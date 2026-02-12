@@ -1,0 +1,523 @@
+scraped_at;kick_off;country;league;home;away;odds_1;odds_x;odds_2;score;status
+2026-02-07T14:24:48.591472;00:00;Bolivia;Torneo Amistoso de Verano;Bolivar;The Strongest;1.29;5.32;8.47;1-0;finished
+2026-02-07T14:24:48.591472;00:00;Brazil;Catarinense;Figueirense;Joinville;1.53;3.52;6.54;1-0;finished
+2026-02-07T14:24:48.591472;00:00;Brazil;Mineiro;Betim;Itabirito;2.26;3.1;3.1;0-2;finished
+2026-02-07T14:24:48.591472;00:00;Chile;Liga de Primera;A. Italiano;U. De Concepcion;2.21;3.2;3.27;3-0;finished
+2026-02-07T14:24:48.591472;00:20;Colombia;Primera A;Dep. Pasto;Bucaramanga;3.46;2.85;2.29;0-0;finished
+2026-02-07T14:24:48.591472;00:30;Brazil;Gaucho;SER Caxias;Ypiranga FC;1.88;3.01;4.5;0-2;finished
+2026-02-07T14:24:48.591472;00:30;Paraguay;Copa de Primera;Sp. Luqueno;Ameliano;2.26;3.06;3.21;0-1;finished
+2026-02-07T14:24:48.591472;00:30;Venezuela;Liga FUTVE;Anzoategui FC;Rayo Zuliano;1.62;3.62;5.26;1-3;finished
+2026-02-07T14:24:48.591472;00:45;Mexico;Liga MX U21;Club Tijuana U21;Puebla U21;1.95;3.34;3.52;1-2;finished
+2026-02-07T14:24:48.591472;01:00;Argentina;Liga Profesional;Central Cordoba;Union de Santa Fe;3.37;2.85;2.4;1-0;finished
+2026-02-07T14:24:48.591472;01:00;Trinidad and Tobago;TT Premier League;La Horquetta;Central FC;6.08;4.92;1.36;;upcoming
+2026-02-07T14:24:48.591472;01:30;Uruguay;Liga AUF Uruguaya;Wanderers;Defensor Sp.;3.0;3.0;2.44;1-1;finished
+2026-02-07T14:24:48.591472;02:00;Guatemala;Liga Nacional;Malacateco;Municipal;2.51;2.92;2.82;1-3;finished
+2026-02-07T14:24:48.591472;02:00;Honduras;Liga Nacional;Juticalpa;Genesis;2.31;3.49;2.62;1-1;finished
+2026-02-07T14:24:48.591472;02:00;Mexico;Liga de Expansion MX;Tepatitlan de Morelos;Correcaminos;1.36;4.69;7.56;2-1;finished
+2026-02-07T14:24:48.591472;02:00;Mexico;Liga de Expansion MX;Venados;Alebrijes Oaxaca;1.69;3.96;4.21;3-3;finished
+2026-02-07T14:24:48.591472;02:00;Mexico;Liga MX;Tigres UANL;Santos Laguna;1.26;5.96;9.36;5-1;finished
+2026-02-07T14:24:48.591472;02:00;Mexico;Liga MX;Necaxa;Atl. San Luis;2.48;3.29;2.8;4-1;finished
+2026-02-07T14:24:48.591472;02:00;Mexico;Liga Premier Serie A;Canoneros;Montaneses;4.65;4.84;1.46;0-0;finished
+2026-02-07T14:24:48.591472;02:06;Mexico;Liga MX Women;Pachuca W;Mazatlan FC W;1.02;13.9;36.09;3-0;finished
+2026-02-07T14:24:48.591472;02:30;Australia & Oceania;OFC Pro League;Auckland FC 2;Solomon Kings;1.36;4.31;8.67;1-3;finished
+2026-02-07T14:24:48.591472;02:30;Colombia;Primera A;Ind. Medellin;Inter Bogotá;1.53;3.83;6.23;1-2;finished
+2026-02-07T14:24:48.591472;02:30;Panama;LPF;San Francisco;Independiente;2.77;3.02;2.51;0-3;finished
+2026-02-07T14:24:48.591472;03:00;Costa Rica;Primera Division;Liberia;Puntarenas FC;1.98;3.13;3.95;1-4;finished
+2026-02-07T14:24:48.591472;03:00;Mexico;Liga MX Women;Monterrey W;Club Tijuana W;1.37;4.9;6.48;2-0;finished
+2026-02-07T14:24:48.591472;03:15;World;Club Friendly;Adelaide Croatia Raiders (Aus);NE Metrostars (Aus);10.97;6.31;1.17;0-2;finished
+2026-02-07T14:24:48.591472;04:00;Mexico;Liga de Expansion MX;Zacatecas Mineros;Atl. Morelia;1.97;3.49;3.49;1-1;finished
+2026-02-07T14:24:48.591472;04:06;Mexico;Liga MX;Club Tijuana;Puebla;1.68;3.96;4.66;0-0;finished
+2026-02-07T14:24:48.591472;04:06;Mexico;Liga MX;Mazatlan FC;Guadalajara Chivas;7.35;4.68;1.4;1-2;finished
+2026-02-07T14:24:48.591472;05:00;Australia;A-League;Auckland FC;Sydney FC;1.82;3.78;4.03;1-0;finished
+2026-02-07T14:24:48.591472;05:00;Japan;J1 League;Chiba;Urawa Reds;3.47;3.37;2.1;0-2;finished
+2026-02-07T14:24:48.591472;05:30;Japan;J1 League;FC Tokyo;Kashima Antlers;2.76;3.15;2.61;2-1;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Tochigi City;Vegalta Sendai;2.65;3.06;2.57;1-4;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Omiya Ardija;Yamaga;1.49;4.26;5.54;2-1;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Yokohama FC;Montedio Yamagata;2.06;3.19;3.42;1-2;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Shonan Bellmare;Blaublitz;2.06;3.2;3.41;1-2;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Kofu;Fukushima Utd;1.62;3.82;4.74;4-1;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Iwata;Nagano;1.42;4.44;6.13;1-0;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Nara Club;Tokushima;5.1;3.91;1.57;0-6;finished
+2026-02-07T14:24:48.591472;06:00;Japan;J2/J3 League;Giravanz Kitakyushu;Gainare Tottori;2.19;3.14;3.14;1-3;finished
+2026-02-07T14:24:48.591472;06:30;Australia & Oceania;OFC Pro League;PNG Hekari;South Island United;5.32;4.12;1.52;1-2;finished
+2026-02-07T14:24:48.591472;07:00;Australia;A-League;Brisbane Roar;Central Coast Mariners;1.72;3.86;4.52;1-2;finished
+2026-02-07T14:24:48.591472;07:30;Australia;NPL NSW;NWS Spirit;Sutherland Sharks;2.5;3.65;2.42;1-0;finished
+2026-02-07T14:24:48.591472;08:00;Australia;NSW League One;Bankstown City Lions;Rydalmere Lions;1.39;4.76;6.05;4-5;finished
+2026-02-07T14:24:48.591472;08:00;Hong Kong;Senior Shield;North District;Tai Po;2.35;3.7;2.52;2-3;finished
+2026-02-07T14:24:48.591472;08:00;Japan;J1 League;Cerezo Osaka;Gamba Osaka;2.17;3.57;3.11;0-1;finished
+2026-02-07T14:24:48.591472;08:00;Philippines;PFL;Kaya;Don Bosco Garelli;1.01;16.83;27.0;6-0;finished
+2026-02-07T14:24:48.591472;08:00;Taiwan;Mulan Football League Women;Valkyrie W;Kaohsiung W;20.86;9.17;1.07;0-3;finished
+2026-02-07T14:24:48.591472;08:00;Taiwan;Mulan Football League Women;Taichung Blue W;AC Taipei W;1.25;5.37;8.71;2-1;finished
+2026-02-07T14:24:48.591472;08:30;Australia;NPL NSW;St George Saints;Wollongong Wolves;2.66;3.57;2.3;3-0;finished
+2026-02-07T14:24:48.591472;08:45;Australia;NSW League One;Northern Tigers;Canterbury Bankstown;1.66;3.95;4.09;3-2;finished
+2026-02-07T14:24:48.591472;09:00;Australia;NPL NSW;Marconi Stallions;APIA Leichhardt;2.61;3.58;2.36;2-1;finished
+2026-02-07T14:24:48.591472;09:00;Australia;NSW League One;Bulls Academy;Inter Lions;2.09;3.87;2.74;2-0;finished
+2026-02-07T14:24:48.591472;09:00;South Africa;Diski Challenge;Siwelele U23;Amazulu U23;1.72;3.64;4.06;1-1;finished
+2026-02-07T14:24:48.591472;09:00;South Africa;Diski Challenge;Mamelodi Sundowns U23;Sekhukhune U23;1.47;3.95;5.76;2-0;finished
+2026-02-07T14:24:48.591472;09:00;South Africa;Diski Challenge;Magesi U23;Richards Bay U23;2.49;3.24;2.53;0-1;finished
+2026-02-07T14:24:48.591472;09:00;South Africa;Diski Challenge;Durban City U23;Polokwane U23;1.7;3.64;4.14;0-0;finished
+2026-02-07T14:24:48.591472;09:00;South Africa;Diski Challenge;Chippa Utd. U23;Marumo Gallants U23;3.4;3.61;1.87;;upcoming
+2026-02-07T14:24:48.591472;09:00;World;Club Friendly;Kolos Kovalivka (Ukr);LNZ Cherkasy (Ukr);6.58;4.76;1.36;0-1;finished
+2026-02-07T14:24:48.591472;09:15;Australia;NSW League One;Dulwich Hill;Hakoah Sydney;3.06;3.9;1.94;1-1;finished
+2026-02-07T14:24:48.591472;09:30;Australia;A-League Women;Melbourne Victory W;Newcastle W;1.55;4.21;4.92;2-1;finished
+2026-02-07T14:24:48.591472;09:30;Indonesia;Super League;FC Bhayangkara;Borneo;2.73;2.97;2.64;1-2;finished
+2026-02-07T14:24:48.591472;09:30;Indonesia;Super League;Persik Kediri;Dewa United;2.59;3.19;2.61;2-1;finished
+2026-02-07T14:24:48.591472;09:30;Laos;Lao League;GB FC;Young Elephant;2.46;3.22;2.6;0-1;finished
+2026-02-07T14:24:48.591472;09:35;Australia;A-League;WS Wanderers;Melbourne City;2.57;3.41;2.65;1-1;finished
+2026-02-07T14:24:48.591472;10:00;Malaysia;MFL Challenge Cup;Imigresen;Kelantan The Real Warriors;1.85;3.64;3.51;1-2;finished
+2026-02-07T14:24:48.591472;10:00;Vietnam;V.League 2;Bac Ninh;Long An;1.44;3.74;6.9;2-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Sturm Graz II (Aut);Taborsko (Cze);2.86;3.78;2.1;1-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Hradec Kralove B (Cze);Dukla Prague B (Cze);1.57;4.2;4.1;1-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Kosmonosy (Cze);Jablonec B (Cze);2.45;3.25;2.45;2-3;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Meteor Prague (Cze);Zapy (Cze);10.5;7.0;1.13;1-4;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Polanka nad Odrou (Cze);Brumov (Cze);1.09;7.0;17.0;1-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Zlin B (Cze);Uhersky Brod (Cze);;;;2-0;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Slavia Prague U20 (Cze);Pardubice B (Cze);1.84;4.1;3.0;0-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Pohronie (Svk);Banik Prievidza (Svk);1.01;13.0;51.0;2-0;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Beltinci (Slo);Varteks Varazdin (Cro);1.49;4.46;5.09;1-1;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;Din. Minsk (Blr);Slutsk (Blr);1.37;4.25;6.5;5-0;finished
+2026-02-07T14:24:48.591472;10:00;World;Club Friendly;TSV Grafenstein (Aut);ASKO Wolfnitz (Aut);1.39;5.07;6.06;1-1;finished
+2026-02-07T14:24:48.591472;10:30;World;Club Friendly;Varnsdorf (Cze);Hradek nad Nisou (Cze);1.66;3.8;3.9;3-1;finished
+2026-02-07T14:24:48.591472;10:30;World;Club Friendly;Brozany (Cze);Admira Prague (Cze);1.94;4.0;2.83;2-1;finished
+2026-02-07T14:24:48.591472;10:45;Philippines;PFL;Tuloy;Philippine Army;1.03;10.64;41.19;6-2;finished
+2026-02-07T14:24:48.591472;11:00;Greece;Division A Women;OFI Crete W;Atromitou W;1.02;13.49;32.1;3-0;finished
+2026-02-07T14:24:48.591472;11:00;Italy;Primavera 2;Ascoli U19;Salernitana U19;1.82;3.63;3.76;4-2;finished
+2026-02-07T14:24:48.591472;11:00;Italy;Primavera 2;Palermo U19;Benevento U19;2.68;3.41;2.37;2-2;finished
+2026-02-07T14:24:48.591472;11:00;Portugal;Liga Revelacao U23;Maritimo U23;Gil Vicente U23;3.27;3.63;1.98;0-1;finished
+2026-02-07T14:24:48.591472;11:00;South Africa;Diski Challenge;Golden Arrows U23;Stellenbosch U23;3.78;3.81;1.74;;upcoming
+2026-02-07T14:24:48.591472;11:00;Taiwan;Mulan Football League Women;Taipei Bravo W;Taichung Sakura W;4.29;3.9;1.65;0-1;finished
+2026-02-07T14:24:48.591472;11:00;Taiwan;Mulan Football League Women;Hualien W;Hang Yuan W;15.54;7.19;1.13;0-2;finished
+2026-02-07T14:24:48.591472;11:00;Vietnam;V.League 2;Quang Ninh;Van Hien;2.4;2.99;2.9;1-1;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Brno B (Cze);Ruzomberok B (Svk);1.05;8.0;21.0;2-1;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Puchov (Svk);Kromeriz (Cze);2.79;4.01;2.08;1-0;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Norrby (Swe);Onsala (Swe);1.41;4.39;5.45;1-0;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;SK Hranice (Cze);Valasske Mezirici (Cze);1.78;3.25;3.9;5-1;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;I. Bratislava (Svk);Hodonin (Cze);1.69;3.5;4.1;5-3;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Meyrin (Sui);Bavois (Sui);4.12;3.88;1.71;1-0;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Chindia Targoviste (Rou);FC Voluntari (Rou);3.98;3.79;1.65;0-2;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Nove Mesto na Morave (Cze);Caslav (Cze);1.76;3.25;4.1;1-1;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;FK Humenne (Svk);Slavia TU Kosice (Svk);3.0;3.1;2.14;0-3;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Concordia (Rou);Tunari (Rou);2.55;2.9;2.6;0-1;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Austria Vienna (Am) (Aut);Traiskirchen (Aut);1.36;5.44;6.14;8-4;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Bjelovar (Cro);Zdralovi (Cro);5.25;4.03;1.55;0-2;finished
+2026-02-07T14:24:48.591472;11:00;World;Club Friendly;Kuressaare (Est);Nomme Utd (Est);2.54;4.01;2.19;3-3;finished
+2026-02-07T14:24:48.591472;11:30;Azerbaijan;I Liqa;Shimal;Mingachevir;10.61;5.43;1.2;0-3;finished
+2026-02-07T14:24:48.591472;11:30;Bulgaria;efbet League;Cherno More;Spartak Varna;1.33;4.71;8.83;0-0;finished
+2026-02-07T14:24:48.591472;11:30;Italy;Primavera 2;Como U19;Udinese U19;1.52;4.42;4.91;2-2;finished
+2026-02-07T14:24:48.591472;11:30;Italy;Primavera 2;Sudtirol U19;Sampdoria U19;2.63;3.36;2.43;0-2;finished
+2026-02-07T14:24:48.591472;11:30;Italy;Primavera 2;Crotone U19;Pisa U19;3.87;3.51;1.83;2-2;finished
+2026-02-07T14:24:48.591472;11:30;Spain;Primera Federacion Women;Atl. Madrid B W;Real Madrid B W;2.74;3.06;2.48;1-0;finished
+2026-02-07T14:24:48.591472;11:30;Spain;Primera Federacion Women;Alaves W;Barcelona B W;1.94;3.38;3.56;1-2;finished
+2026-02-07T14:24:48.591472;11:30;Turkey;1. Lig;Sariyer;Sivasspor;2.3;3.22;2.96;1-0;finished
+2026-02-07T14:24:48.591472;11:30;Turkey;1. Lig;Hatayspor;Erokspor;20.56;10.84;1.07;0-5;finished
+2026-02-07T14:24:48.591472;11:30;World;Club Friendly;Flora (Est);Ogre United (Lat);1.18;6.81;10.41;1-0;finished
+2026-02-07T14:24:48.591472;11:30;World;Club Friendly;Tychy (Pol);Bielsko-Biala (Pol);;;;0-2;finished
+2026-02-07T14:24:48.591472;11:35;World;Club Friendly;Atus Ferlach (Aut);Annabichler (Aut);1.85;4.16;3.19;3-0;finished
+2026-02-07T14:24:48.591472;12:00;Burundi;Primus League;Dynamik;Le Messager Ngozi;3.15;3.85;1.93;;upcoming
+2026-02-07T14:24:48.591472;12:00;Cambodia;CPL;Tiffy Army;Kirivong Sok Sen Chey;1.87;3.59;3.44;0-4;finished
+2026-02-07T14:24:48.591472;12:00;Cambodia;CPL;Phnom Penh Crown;NagaWorld;1.63;3.66;4.47;2-1;finished
+2026-02-07T14:24:48.591472;12:00;Czech Republic;Czech Cup Women;Sparta Prague W;Liberec W;1.1;8.56;14.61;5-2;finished
+2026-02-07T14:24:48.591472;12:00;Greece;Gamma Ethniki - Group 3;Lefkimmi;Anagennisi Schimatariou;1.56;3.79;5.18;;upcoming
+2026-02-07T14:24:48.591472;12:00;Greece;Gamma Ethniki - Group 5;Afantou;Asteras Kaisarianis;2.14;3.12;3.27;;upcoming
+2026-02-07T14:24:48.591472;12:00;Iceland;League Cup;Vikingur Reykjavik;Njardvik;1.22;6.46;8.74;1-1;finished
+2026-02-07T14:24:48.591472;12:00;Portugal;Campeonato Nacional U19;Rio Ave U19;Benfica U19;5.33;4.12;1.51;1-1;finished
+2026-02-07T14:24:48.591472;12:00;Portugal;Liga Portugal 2;Lusitania FC;Felgueiras;3.27;3.04;2.24;2-1;finished
+2026-02-07T14:24:48.591472;12:00;Portugal;Liga Revelacao U23;Portimonense U23;Rio Ave U23;2.38;3.33;2.72;1-3;finished
+2026-02-07T14:24:48.591472;12:00;Romania;Superliga;Unirea Slobozia;Farul Constanta;3.54;3.13;2.12;2-1;finished
+2026-02-07T14:24:48.591472;12:00;Seychelles;Premier League;Lightstars;Real Maldives;2.73;3.98;2.12;;upcoming
+2026-02-07T14:24:48.591472;12:00;Spain;Liga F Women;Eibar W;Granada CF W;3.19;3.04;2.24;0-2;finished
+2026-02-07T14:24:48.591472;12:00;Spain;Tercera RFEF - Group 12;Real Union Tenerife;Yaiza;1.7;3.41;5.06;2-0;finished
+2026-02-07T14:24:48.591472;12:00;Spain;Tercera RFEF - Group 4;Eibar C;UD Aretxabaleta;2.63;3.37;2.42;4-2;finished
+2026-02-07T14:24:48.591472;12:00;Vietnam;V.League 1;Phu Dong Ninh Binh;Gia Lai;1.35;4.54;8.16;1-2;finished
+2026-02-07T14:24:48.591472;12:00;Vietnam;V.League 1;Binh Duong;PVF-CAND;1.87;3.42;3.88;1-2;finished
+2026-02-07T14:24:48.591472;12:00;Vietnam;V.League 2;Quy Nhon United;Xuan Thien Phu Tho;2.12;3.25;3.06;2-0;finished
+2026-02-07T14:24:48.591472;12:00;World;Club Friendly;Karpaty Lviv (Ukr);GAIS (Swe);2.63;3.57;2.35;0-1;finished
+2026-02-07T14:24:48.591472;12:00;World;Club Friendly;Narva (Est);Paide (Est);2.59;3.57;2.28;1-1;finished
+2026-02-07T14:24:48.591472;12:00;World;Club Friendly;Polkowice (Pol);Kluczbork (Pol);;;;;upcoming
+2026-02-07T14:24:48.591472;12:00;World;Club Friendly;Furstenfeld (Aut);Gleisdorf (Aut);2.81;4.21;2.01;1-2;finished
+2026-02-07T14:24:48.591472;12:00;World;Club Friendly;Sportunion Mauer (Aut);Ried (Am) (Aut);1.69;4.32;3.79;2-3;finished
+2026-02-07T14:24:48.591472;12:15;World;Club Friendly;FBK Karlstad (Swe);Enkopings SK (Swe);2.62;3.15;2.37;2-1;finished
+2026-02-07T14:24:48.591472;12:15;World;Club Friendly;Pribram (Cze);Pisek (Cze);1.71;4.17;3.83;2-0;finished
+2026-02-07T14:24:48.591472;13:00;Germany;Oberliga Bremen;Blumenthaler;Habenhauser;;;;;upcoming
+2026-02-07T14:24:48.591472;13:00;Germany;Oberliga Bremen;Geestemunde;Eiche Horn;;;;;upcoming
+2026-02-07T14:24:48.591472;13:00;Kosovo;Superliga;Drenica;KF Llapi;2.38;3.31;2.58;;upcoming
+2026-02-07T14:24:48.591472;13:00;Lesotho;Premier League;LU FC;Matlama;4.9;4.3;1.51;;upcoming
+2026-02-07T14:24:48.591472;13:00;Seychelles;Premier League;Bazar Brothers;Anse Reunion;1.84;3.7;3.6;;upcoming
+2026-02-07T14:24:48.591472;13:00;Spain;Tercera RFEF - Group 12;Panaderia;San Bartolome;1.45;3.88;6.6;;upcoming
+2026-02-07T14:24:48.591472;13:00;Syria;Premier League;Horriya;Foutoua;2.77;2.82;2.5;;upcoming
+2026-02-07T14:24:48.591472;13:00;Syria;Premier League;Al Karamah;Hottin;2.99;2.87;2.38;;upcoming
+2026-02-07T14:24:48.591472;13:00;World;Club Friendly;Sutjeska (Mne);Otrant (Mne);1.77;3.7;3.67;;upcoming
+2026-02-07T14:24:48.591472;13:30;Germany;Oberliga NOFV- Sud;Bautzen;Halle;;;;;upcoming
+2026-02-07T14:24:48.591472;13:30;Germany;Oberliga NOFV- Sud;Plauen;RSV Eintracht;;;;;upcoming
+2026-02-07T14:24:48.591472;13:30;Germany;Oberliga NOFV- Sud;Stendal;Sandersdorf;;;;;upcoming
+2026-02-07T14:24:48.591472;13:30;Germany;Oberliga NOFV- Sud;Auerbach;Freital;;;;;upcoming
+2026-02-07T14:24:48.591472;13:30;Libya;Premier League;Al-Suqoor;Al Hilal Benghazi;14.0;5.4;1.19;;upcoming
+2026-02-07T14:24:48.591472;13:30;Malawi;Castel Challenge Cup;Dedza Dynamos;Blue Eagles;3.16;3.2;2.12;;upcoming
+2026-02-07T14:24:48.591472;14:00;Burundi;Primus League;Garage Express;Olympic S.;5.2;4.6;1.46;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Oberliga Bremen;OSC Bremerhaven;Woltmershausen;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Oberliga Bremen;Aumund-Vegesack;Vatan Bremen;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Oberliga Westfalen;Turkspor Dortmund;ASC 09 Dortmund;3.44;4.41;1.7;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Oberliga Westfalen;Vreden;Clarholz;2.17;4.29;2.44;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Regionalliga Nordost;Altglienicke;Eilenburg;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Regionalliga Nordost;BFC Preussen;Luckenwalde;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Germany;Regionalliga West;Lotte;Schalke II;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 1;Doxa Dramas;Panthrakikos;2.2;3.18;2.95;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 1;Iraklis Thermaikou;Poseidonas Michanionas;1.96;3.0;3.77;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 2;Pierikos;Veria;3.29;3.06;2.08;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 3;Proodos Rogon;Elassona;2.66;3.3;2.39;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 3;Lamia;Anthoupoli;1.39;3.92;8.28;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 3;Tilikratis L.;Nea Selefkia;1.36;3.93;8.8;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 3;Aris Filiaton;Asteras Stavrou;2.34;3.13;2.7;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 3;AO Trikala;Anagennisi Arta;1.67;3.18;5.18;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 4;Pelopas Kiatou;Ermis Meligous;1.39;4.1;7.92;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 5;Aris Petroupolis;Nea Artaki;1.7;3.32;4.79;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 6;Chaidari;AO Ilisiakos;3.03;3.24;2.18;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 6;Kyanos A. V.;Aias;1.49;3.7;6.34;;upcoming
+2026-02-07T14:24:48.591472;14:00;Italy;Primavera 2;Cosenza U19;Empoli U19;7.64;4.3;1.38;;upcoming
+2026-02-07T14:24:48.591472;14:00;Libya;Premier League;Al Borouq;Military Union;13.0;4.3;1.27;;upcoming
+2026-02-07T14:24:48.591472;14:00;Norway;OBOS Supercup;Asker;Ull/Kisa;2.83;4.48;1.91;;upcoming
+2026-02-07T14:24:48.591472;14:00;Rwanda;Premier League;Bugesera;APR;6.15;3.33;1.56;;upcoming
+2026-02-07T14:24:48.591472;14:00;Spain;LaLiga;Rayo Vallecano;Oviedo;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;World;Club Friendly;Slask Wroclaw II (Pol);Slavia Prague B (Cze);5.0;3.97;1.57;;upcoming
+2026-02-07T14:24:48.591472;14:00;World;Club Friendly;Ol. Grudziadz (Pol);Elana Torun (Pol);1.74;3.69;4.1;;upcoming
+2026-02-07T14:24:48.591472;14:00;World;Club Friendly;Spartak Moscow (Rus);Dalian Yingbo (Chn);1.11;7.54;21.29;;upcoming
+2026-02-07T14:24:48.591472;14:00;World;Club Friendly;FK Rostov (Rus);Qingdao West Coast (Chn);1.4;4.4;8.4;;upcoming
+2026-02-07T14:24:48.591472;14:00;World;Friendly International Women;India W;Csikszereda M. Ciuc W;2.72;3.15;2.42;;upcoming
+2026-02-07T14:24:48.591472;14:00;Zambia;Super League;Green Eagles;NAPSA Stars;;;;;upcoming
+2026-02-07T14:24:48.591472;14:00;Zambia;Super League;Green Buffaloes;Nkwazi;2.58;2.39;3.51;;upcoming
+2026-02-07T14:24:48.591472;14:00;Zambia;Super League;Kabwe;Kansanshi;1.9;2.92;4.39;;upcoming
+2026-02-07T14:24:48.591472;14:00;Zambia;Super League;Zanaco;MUZA;2.16;2.84;3.53;;upcoming
+2026-02-07T14:24:48.591472;14:25;Oman;Professional League;Ibri;Al Seeb;12.53;5.52;1.18;;upcoming
+2026-02-07T14:24:48.591472;14:25;United Arab Emirates;Pro League U23;Al Ain U23;Al Jazira U23;1.51;4.1;5.09;;upcoming
+2026-02-07T14:24:48.591472;14:25;United Arab Emirates;UAE League;Dibba Al Fujairah;Bani Yas;3.64;3.46;1.9;;upcoming
+2026-02-07T14:24:48.591472;14:30;Algeria;Ligue 2;Khroub;Beni Oulbane;1.7;3.09;5.07;;upcoming
+2026-02-07T14:24:48.591472;14:30;Algeria;Ligue 2;ASM Oran;Bechar Djedid;1.37;3.7;8.9;;upcoming
+2026-02-07T14:24:48.591472;14:30;Finland;Liiga Cup;Jaro;AC Oulu;4.11;3.85;1.7;;upcoming
+2026-02-07T14:24:48.591472;14:30;Germany;Oberliga Niedersachsen;Wetschen;Wilhelmshaven;;;;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Cittadella U19;Reggiana U19;1.63;3.59;4.79;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Pro Vercelli U19;Lecco U19;2.7;3.39;2.29;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Renate U19;AlbinoLeffe U19;1.83;3.59;3.74;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Venezia U19;Padova U19;1.89;3.64;3.35;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Avellino U19;Pescara U19;2.42;3.39;2.52;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Primavera 2;Bari U19;Spezia U19;2.58;3.09;2.61;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group A;Lumezzane;Cittadella;2.57;3.04;2.64;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group A;Novara;Brescia;3.33;2.95;2.19;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group C;Crotone;Atalanta U23;1.92;3.3;3.7;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group C;Giugliano;Cosenza;3.38;3.2;2.06;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group C;Casertana;Foggia;1.46;3.91;6.59;;upcoming
+2026-02-07T14:24:48.591472;14:30;Italy;Serie C - Group C;Casarano;Sorrento;1.94;3.2;3.75;;upcoming
+2026-02-07T14:24:48.591472;14:30;Libya;Premier League;Al Qadisiyah;Al Watan;3.05;3.05;2.26;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Derde Divisie;Harkemase Boys;VV DOVO;2.1;3.18;3.18;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Tweede Divisie;ACV Assen;Hoek;3.09;3.79;2.0;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Tweede Divisie;RKAV Volendam;Jong Sparta Rotterdam;2.19;4.04;2.58;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Tweede Divisie;Hardenberg;Katwijk;2.03;3.6;3.12;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Tweede Divisie;GVVV;HFC;1.8;3.92;3.56;;upcoming
+2026-02-07T14:24:48.591472;14:30;Netherlands;Tweede Divisie;Excelsior Maassluis;Spakenburg;3.24;3.78;1.94;;upcoming
+2026-02-07T14:24:48.591472;14:30;World;Club Friendly;Rukh Lviv (Ukr);Rudes (Cro);2.27;3.95;2.53;;upcoming
+2026-02-07T14:24:48.591472;14:30;World;Club Friendly;Kagran (Aut);Favoritner (Aut);9.79;6.76;1.16;;upcoming
+2026-02-07T14:24:48.591472;14:40;Kuwait;Premier League;Al Jahra;Al Salmiya;6.07;4.02;1.46;;upcoming
+2026-02-07T14:24:48.591472;14:45;Bahrain;Premier League;Al Riffa;Al-Hidd;1.33;4.44;8.17;;upcoming
+2026-02-07T14:24:48.591472;14:45;Burundi;Primus League;Muzinga;Royal Vision;2.02;3.75;2.94;;upcoming
+2026-02-07T14:24:48.591472;14:45;Hungary;NB I.;Debrecen;Paks;3.09;3.4;2.16;;upcoming
+2026-02-07T14:24:48.591472;14:45;Poland;Ekstraklasa;Arka Gdynia;Legia;3.97;3.47;1.88;;upcoming
+2026-02-07T14:24:48.591472;15:00;Algeria;Ligue 1;Mostaganem;Oran;2.52;2.59;3.21;;upcoming
+2026-02-07T14:24:48.591472;15:00;Botswana;Premier League;Matebele;Black Lions;1.66;3.2;5.32;;upcoming
+2026-02-07T14:24:48.591472;15:00;Brazil;Paulista A4;Colorado Caieiras;Vocem;2.34;2.9;2.99;;upcoming
+2026-02-07T14:24:48.591472;15:00;Croatia;HNL;Vukovar 1991;Istra 1961;3.05;3.25;2.24;;upcoming
+2026-02-07T14:24:48.591472;15:00;Czech Republic;Chance Liga;Ostrava;Sigma Olomouc;2.56;3.14;2.72;;upcoming
+2026-02-07T14:24:48.591472;15:00;Czech Republic;Chance Liga;Jablonec;Slovacko;1.69;3.66;4.78;;upcoming
+2026-02-07T14:24:48.591472;15:00;Czech Republic;Chance Liga;Teplice;Karvina;3.04;3.31;2.26;;upcoming
+2026-02-07T14:24:48.591472;15:00;England;Premier League 2;Nottingham U21;West Brom U21;1.37;4.91;5.89;;upcoming
+2026-02-07T14:24:48.591472;15:00;England;Premier League 2;Chelsea U21;Blackburn U21;1.15;7.82;10.25;;upcoming
+2026-02-07T14:24:48.591472;15:00;France;National 2 - Group B;Borgo;Chambly;2.27;3.18;2.86;;upcoming
+2026-02-07T14:24:48.591472;15:00;Hungary;NB II.;Videoton;Ajka;1.84;3.25;4.03;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Primavera 2;Monopoli U19;Perugia U19;3.82;3.55;1.8;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie A Women;Como W;Juventus W;6.87;4.68;1.36;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Carrarese;Sudtirol;2.48;2.91;3.16;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Catanzaro;Reggiana;1.75;3.48;4.81;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Frosinone;Venezia;3.66;3.43;1.99;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Juve Stabia;Padova;1.75;3.3;5.15;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Mantova;Bari;2.13;3.07;3.69;;upcoming
+2026-02-07T14:24:48.591472;15:00;Italy;Serie B;Modena;Sampdoria;1.8;3.14;5.2;;upcoming
+2026-02-07T14:24:48.591472;15:00;Lebanon;Premier League;Al Sahel;Nejmeh SC;6.64;3.65;1.45;;upcoming
+2026-02-07T14:24:48.591472;15:00;Lesotho;Premier League;Linare;Lijabatho;3.1;3.9;1.93;;upcoming
+2026-02-07T14:24:48.591472;15:00;Lesotho;Premier League;Liphakoe;Lifofane;7.2;3.65;1.46;;upcoming
+2026-02-07T14:24:48.591472;15:00;Morocco;Botola 2;US Boujaad;Chabab Benguerir;1.92;2.76;4.49;;upcoming
+2026-02-07T14:24:48.591472;15:00;Morocco;Botola 2;Jeunesse Massira;Wydad Fes;2.17;2.64;3.77;;upcoming
+2026-02-07T14:24:48.591472;15:00;Morocco;Botola 2;Mouloudia Oujda;Amal Tiznit;1.96;2.88;4.04;;upcoming
+2026-02-07T14:24:48.591472;15:00;Morocco;Botola 2;Jeunesse Sportive Soualem;KAC Kenitra;2.27;2.68;3.44;;upcoming
+2026-02-07T14:24:48.591472;15:00;Morocco;Botola 2;Chabab Atlas Khenifra;USM Oujda;2.25;2.41;4.11;;upcoming
+2026-02-07T14:24:48.591472;15:00;Netherlands;Tweede Divisie;Quick Boys;De Treffers;1.84;3.63;3.54;;upcoming
+2026-02-07T14:24:48.591472;15:00;Netherlands;Tweede Divisie;Kozakken Boys;Barendrecht;2.04;3.64;2.99;;upcoming
+2026-02-07T14:24:48.591472;15:00;Netherlands;Tweede Divisie;IJsselmeervogels;Rijnsburgse Boys;3.71;4.24;1.68;;upcoming
+2026-02-07T14:24:48.591472;15:00;Portugal;Liga Portugal 2;Maritimo;SC Farense;1.72;3.42;4.8;;upcoming
+2026-02-07T14:24:48.591472;15:00;San Marino;Campionato Sammarinese;Libertas;Murata;1.96;3.22;3.43;;upcoming
+2026-02-07T14:24:48.591472;15:00;San Marino;Campionato Sammarinese;Cosmos;San Giovanni;1.72;3.5;4.1;;upcoming
+2026-02-07T14:24:48.591472;15:00;San Marino;Campionato Sammarinese;Faetano;Cailungo;2.48;3.07;2.59;;upcoming
+2026-02-07T14:24:48.591472;15:00;San Marino;Campionato Sammarinese;Pennarossa;Tre Penne;12.42;5.7;1.17;;upcoming
+2026-02-07T14:24:48.591472;15:00;Saudi Arabia;Saudi Professional League;Al Kholood;Al Shabab;3.78;3.57;1.85;;upcoming
+2026-02-07T14:24:48.591472;15:00;Slovenia;Prva liga;Primorje;Bravo;2.66;3.26;2.45;;upcoming
+2026-02-07T14:24:48.591472;15:00;Switzerland;Super League Women;Luzern W;Thun W;1.79;3.55;3.73;;upcoming
+2026-02-07T14:24:48.591472;15:00;Wales;Cymru North;Brickfield;Airbus;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;Wales;Cymru South;Trefelin;Cardiff Draconians;1.61;3.96;4.45;;upcoming
+2026-02-07T14:24:48.591472;15:00;Wales;Cymru South;Baglan Dragons;Aberystwyth;2.7;3.15;2.4;;upcoming
+2026-02-07T14:24:48.591472;15:00;Wales;Cymru South;Ynyshir Albions;Llantwit Major;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;World;Club Friendly;Pari NN (Rus);Yenisey (Rus);1.42;4.4;6.6;;upcoming
+2026-02-07T14:24:48.591472;15:00;World;Club Friendly;Siegen (Ger);Steinbach Haiger (Ger);2.28;3.73;2.51;;upcoming
+2026-02-07T14:24:48.591472;15:00;World;Club Friendly Women;Stabaek W (Nor);Brondby W (Den);5.67;4.32;1.44;;upcoming
+2026-02-07T14:24:48.591472;15:00;Zambia;Super League;Mufulira;MUZA;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;Zambia;Super League;Mutondo Stars;Prison Leopards;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;Zambia;Super League;Power Dynamos;Nchanga Rangers;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;Zambia;Super League;Zanaco;Nkana;;;;;upcoming
+2026-02-07T14:24:48.591472;15:15;Netherlands;Tweede Divisie;AFC;Jong Almere City;2.45;3.48;2.46;;upcoming
+2026-02-07T14:24:48.591472;15:30;Angola;Girabola;Primeiro de Agosto;Luanda City;1.46;3.66;6.36;;upcoming
+2026-02-07T14:24:48.591472;15:30;Germany;Bundesliga;Freiburg;Werder Bremen;2.02;3.62;3.61;;upcoming
+2026-02-07T14:24:48.591472;15:30;Germany;Bundesliga;Mainz;Augsburg;1.99;3.57;3.79;;upcoming
+2026-02-07T14:24:48.591472;15:30;Germany;Bundesliga;Wolfsburg;Dortmund;4.57;4.16;1.7;;upcoming
+2026-02-07T14:24:48.591472;15:30;Germany;Bundesliga;St. Pauli;Stuttgart;4.75;3.75;1.75;;upcoming
+2026-02-07T14:24:48.591472;15:30;Germany;Bundesliga;Heidenheim;Hamburger SV;2.95;3.42;2.41;;upcoming
+2026-02-07T14:24:48.591472;15:30;Lesotho;Premier League;Bantu;Defence Force;2.74;3.4;2.26;;upcoming
+2026-02-07T14:24:48.591472;15:30;Oman;Professional League;Al Khaboora;Dhofar;2.95;2.44;2.73;;upcoming
+2026-02-07T14:24:48.591472;15:30;Slovakia;Nike liga;Kosice;Skalica;1.96;3.53;3.49;;upcoming
+2026-02-07T14:24:48.591472;15:30;Slovakia;Nike liga;Ruzomberok;Presov;2.21;3.17;3.21;;upcoming
+2026-02-07T14:24:48.591472;15:30;Slovakia;Nike liga;Trencin;Podbrezova;3.5;3.65;1.92;;upcoming
+2026-02-07T14:24:48.591472;15:30;Spain;Tercera RFEF - Group 11;Mercadal;Rotlet Molinar;1.94;3.04;3.92;;upcoming
+2026-02-07T14:24:48.591472;15:30;Spain;Tercera RFEF - Group 15;Pamplona;CD Ardoi;1.7;3.42;4.55;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru North;Penrhyncoch;Gresford;2.06;3.69;2.85;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru North;Llandudno;Guilsfield;;;;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru North;Mold Alexandra;Denbigh;2.52;3.59;2.32;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru Premier;Barry;Colwyn Bay;2.17;3.4;3.0;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru Premier;Bala;Cardiff Metropolitan;3.52;3.24;2.01;;upcoming
+2026-02-07T14:24:48.591472;15:30;Wales;Cymru Premier;Llanelli;Flint;9.53;5.19;1.27;;upcoming
+2026-02-07T14:24:48.591472;15:45;Spain;Tercera RFEF - Group 4;Zarautz KE;Portugalete;7.48;4.36;1.36;;upcoming
+2026-02-07T14:24:48.591472;16:00;Belgium;Challenger Pro League;Eupen;Kortrijk;3.81;3.47;1.86;;upcoming
+2026-02-07T14:24:48.591472;16:00;Belgium;Jupiler Pro League;Waregem;Dender;2.16;3.35;3.34;;upcoming
+2026-02-07T14:24:48.591472;16:00;Belgium;Super League Women;Club Brugge W;Gent W;1.24;5.85;8.25;;upcoming
+2026-02-07T14:24:48.591472;16:00;Chile;Liga de Primera;Coquimbo;Palestino;2.2;2.94;3.56;;upcoming
+2026-02-07T14:24:48.591472;16:00;Cyprus;Cyprus League;Paralimni;Achnas;14.02;5.79;1.2;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Aveley;Dulwich Hamlet;1.89;3.37;3.62;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Brentwood;Cray Valley;1.7;3.92;3.86;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Burgess Hill;St. Albans;2.54;3.75;2.24;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Cray Wanderers;Ramsgate;2.19;3.76;2.64;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Chatham;Chichester;1.4;4.57;5.96;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Cheshunt;Dartford;3.01;3.58;2.03;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Lewes;Folkestone;5.26;4.0;1.51;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Potters Bar;Billericay;4.38;3.95;1.61;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Welling;Carshalton;2.54;3.56;2.34;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Whitehawk;Hashtag;1.84;3.72;3.43;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Isthmian League Premier Division;Wingate & Finchley;Canvey;1.87;3.55;3.52;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Aldershot;FC Halifax;2.05;3.49;3.22;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Altrincham;Yeovil;2.02;3.45;3.33;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Boston Utd;Sutton;2.26;3.39;2.87;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Brackley Town;Solihull Moors;2.84;3.26;2.35;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Gateshead;Braintree;2.01;3.64;3.3;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Morecambe;Truro;1.93;3.42;3.63;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Rochdale;Carlisle;1.76;3.44;4.39;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Scunthorpe;Southend;2.03;3.48;3.26;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Tamworth;Hartlepool;2.62;3.2;2.54;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;Woking;Boreham Wood;3.52;3.52;1.97;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League;York City;Forest Green;1.75;3.86;3.88;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Alfreton;Buxton;2.91;3.41;2.2;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Bedford;Chester;3.6;3.41;1.91;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Hereford;AFC Fylde;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Leamington;Oxford City;3.19;3.22;2.12;;upcoming
+2026-02-07T14:24:48.591472;14:00;Greece;Gamma Ethniki - Group 4;Panachaiki;Panegialios FC;;;;;upcoming
+2026-02-07T14:24:48.591472;15:00;Zambia;Super League;Green Eagles;Kansanshi;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Marine;Scarborough;2.43;3.16;2.71;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Peterborough Sports;Curzon Ashton;2.06;3.56;3.05;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Radcliffe;King’s Lynn;2.01;3.45;3.24;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;South Shields;Macclesfield;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Southport;Darlington;2.57;3.36;2.45;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Spennymoor;Kidderminster;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Worksop;AFC Telford;3.69;3.66;1.82;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League North;Merthyr Town;Chorley;2.48;3.68;2.37;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Bath;Hemel Hempstead;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Chelmsford;AFC Totton;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Chesham;Eastbourne Boro;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Dag & Red;Chippenham;1.61;3.8;4.84;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Dover;Worthing;4.85;4.37;1.52;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Enfield Town;Horsham FC;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Hampton & Richmond;Hornchurch;3.16;3.51;2.04;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Maidenhead;Farnborough;1.47;4.13;5.87;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Maidstone;Slough;1.5;4.02;5.61;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Salisbury;Ebbsfleet;3.4;3.52;1.95;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Torquay;Dorking;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;National League South;Weston-super-Mare;Tonbridge;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Ashton Utd;Warrington;2.01;3.49;3.16;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Bamber Bridge;Stockton;2.15;3.54;2.85;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Cleethorpes;Morpeth;1.72;3.66;4.08;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;FC United;Prescot;1.78;3.68;3.74;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Guiseley;Lancaster;2.12;3.42;2.97;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Hednesford;Whitby;1.41;4.36;6.21;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Leek;Gainsborough;3.17;3.4;2.04;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Stocksbridge;Hyde;2.53;3.5;2.36;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Warrington Rylands;Hebburn Town;2.55;3.33;2.43;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;NPL Premier Division;Workington;Ilkeston;3.32;3.38;1.98;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Premier League;Arsenal;Sunderland;1.29;5.63;10.96;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Premier League;Bournemouth;Aston Villa;2.9;3.6;2.36;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Premier League;Burnley;West Ham;3.17;3.52;2.24;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Premier League;Fulham;Everton;2.21;3.34;3.4;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Premier League;Wolves;Chelsea;5.28;4.16;1.62;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Sudbury;Spalding United;6.81;5.21;1.31;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Alvechurch;St. Ives;1.8;3.57;3.76;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Barwell;Leiston;2.76;3.61;2.17;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Bishop's Stortford;Worcester;2.79;3.27;2.29;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Bromsgrove;Harborough;5.66;4.13;1.47;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Bury Town;Quorn;2.27;3.38;2.77;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Halesowen;Banbury;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Kettering;Redditch;1.8;3.52;3.81;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Royston;Real Bedford;4.39;3.77;1.65;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Stourbridge;Needham Market;3.25;3.43;1.99;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier Central;Stratford;Stamford;1.57;3.76;5.11;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Evesham;Wimborne;2.62;3.2;2.45;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Gloucester;Weymouth;1.43;4.43;5.62;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Gosport;Chertsey;2.32;3.33;2.69;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Hanwell Town;Sholing;2.72;3.33;2.32;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Havant & W;Basingstoke;1.8;3.69;3.64;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Plymouth Parkway;Berkhamsted;2.9;3.34;2.2;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Poole;Hungerford;1.49;4.2;5.25;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Taunton;Farnham;3.4;3.8;1.85;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Uxbridge;Tiverton;1.76;3.72;3.79;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Walton & Hersham;Bracknell;1.47;4.45;5.13;;upcoming
+2026-02-07T14:24:48.591472;16:00;England;Southern League Premier South;Yate Town;Dorchester;2.12;3.32;3.06;;upcoming
+2026-02-07T14:24:48.591472;16:00;Greece;Super League;AEL Larissa;Panetolikos;1.67;3.44;5.55;;upcoming
+2026-02-07T14:24:48.591472;16:00;Iceland;League Cup;Akranes;Thor Akureyri;1.52;4.57;4.51;;upcoming
+2026-02-07T14:24:48.591472;16:00;Mexico;Liga MX U21;Queretaro U21;Club Leon U21;4.04;3.72;1.74;;upcoming
+2026-02-07T14:24:48.591472;16:00;Mexico;Liga MX U21;Toluca U21;Cruz Azul U21;1.94;3.52;3.43;;upcoming
+2026-02-07T14:24:48.591472;16:00;Mexico;Liga MX U21;Atlas U21;UNAM Pumas U21;2.36;3.54;2.59;;upcoming
+2026-02-07T14:24:48.591472;16:00;Mexico;Liga MX U21;Club America U21;Monterrey U21;2.27;3.54;2.72;;upcoming
+2026-02-07T14:24:48.591472;16:00;Morocco;Botola Pro;Dcheira;FUS Rabat;3.8;2.97;2.02;;upcoming
+2026-02-07T14:24:48.591472;16:00;Nigeria;NPFL;Bendel;Enyimba;1.61;3.22;5.75;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;Irish Cup;Carrick Rangers;Coleraine;4.93;3.91;1.55;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;Irish Cup;H&W Welders;Ballymacash;1.08;8.17;20.87;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;Irish Cup;Portadown;Dungannon;3.09;3.37;2.07;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;Irish Cup;Glentoran;Drumaness;1.03;11.86;32.12;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;Irish Cup;Warrenpoint;Larne;10.86;4.84;1.25;;upcoming
+2026-02-07T14:24:48.591472;16:00;Northern Ireland;NIFL Championship;Newington;Dundela;1.61;3.95;4.32;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group A;Celoricense;SC Mirandela;1.4;3.86;7.62;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group A;Vilaverdense;Desportivo Moncao;1.53;3.57;5.96;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group A;Sao Martinho;SC Vianense;2.49;2.99;2.7;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group A;Brito;Tirsense;2.54;2.86;2.75;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Cinfaes;Florgrade;2.33;2.77;3.2;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Anadia;Aparecida;1.77;3.28;4.27;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Beira Mar;GD Resende;1.7;3.15;5.05;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Gouveia;Rebordosa;14.46;5.46;1.17;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Uniao Lamas;SC Vila Real;2.19;2.88;3.34;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group B;Vila Mea;Salgueiros;2.6;2.81;2.74;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group D;Serpa;Moncarapachense;2.13;2.84;3.56;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group D;O Elvas CAD;Sintrense;2.03;2.88;3.79;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group D;Lagoa;Industria;1.7;3.37;4.61;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group D;GD Alcochetense;Vasco da Gama;1.41;4.05;6.84;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato de Portugal - Group D;Juv. Evora;Louletano;3.31;2.75;2.29;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato Nacional U19;Gil Vicente U19;FC Porto U19;6.06;4.2;1.44;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato Nacional U19;Tondela U19;Alverca U19;2.72;3.05;2.46;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato Nacional U19;Mafra U19;Torreense U19;3.14;3.12;2.17;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato Nacional U19;Braga U19;Pacos Ferreira U19;1.38;4.55;6.37;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Campeonato Nacional U19;Vitoria Guimaraes U19;Chaves U19;1.32;4.72;7.66;;upcoming
+2026-02-07T14:24:48.591472;16:00;Portugal;Liga 3;Varzim;Amarante;1.85;3.08;4.32;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Challenge Cup;St Johnstone;Ayr;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Brora Rangers;Strathspey Thistle;1.08;9.88;13.93;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Clachnacuddin;Buckie Thistle;2.09;3.67;2.88;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Deveronvale;Rothes;1.19;6.44;9.48;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Formartine Utd;Banks O' Dee;1.82;3.55;3.77;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Huntly;Brechin;4.94;4.14;1.53;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Keith;Forres Mechanics;2.4;3.34;2.59;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Lossiemouth;Fraserburgh;10.91;4.52;1.27;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Nairn County;Wick Academy;1.48;4.35;5.14;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Highland League;Turriff Utd;Inverurie;1.79;3.71;3.71;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League One;Cove Rangers;Queen of South;2.68;3.27;2.39;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League One;Inverness;East Fife;1.26;5.19;9.44;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League One;Peterhead;Alloa;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League Two;Edinburgh City;East Kilbride;3.19;3.85;1.91;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League Two;Forfar Athletic;Dumbarton;2.17;3.3;3.02;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;League Two;Stranraer;Annan;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Bo'ness United;Caledonian Braves;2.27;3.64;2.58;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Bonnyrigg Rose;East Stirlingshire;1.12;8.01;11.53;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Celtic B;Cumbernauld Colts;2.11;3.78;2.79;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Civil Service Strollers;Gretna 2008;1.55;4.61;4.3;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Gala Fairydean;Cowdenbeath;2.23;3.74;2.58;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Linlithgow Rose;Hearts B;1.24;6.03;7.7;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Stirling University;Broxburn Athletic;4.12;4.62;1.57;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Lowland League;Berwick;Clydebank FC;6.58;5.26;1.33;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Scottish Cup;Dunfermline;Kelty Hearts;1.23;5.78;10.62;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Scottish Cup;Elgin City;Partick Thistle;7.37;5.12;1.33;;upcoming
+2026-02-07T14:24:48.591472;16:00;Scotland;Scottish Cup;Dundee Utd;Spartans;;;;;upcoming
+2026-02-07T14:24:48.591472;16:00;Serbia;Mozzart Bet Super Liga;Crvena zvezda;Novi Pazar;1.13;7.4;14.65;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Primera Federacion Women;Villarreal W;CA Osasuna W;2.96;3.25;2.19;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Segunda RFEF - Group 5;Colonia M.;Fuenlabrada;3.06;3.13;2.22;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 11;Inter Ibiza;Alcudia;1.97;3.31;3.45;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 11;Manacor;Collerense;1.24;5.21;9.86;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 13;FC Cartagena SAD B;Mazarron CF;3.42;3.25;1.99;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 15;Oberena;Huarte;2.58;3.04;2.58;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 15;Txantrea;Beti Kozkor;1.99;3.52;3.16;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 17;Robres;UD Casetas;1.72;3.25;4.75;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 18;Guadalajara B;Cazalegas;1.86;3.04;4.21;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 4;Alaves C;Real Sociedad C;2.24;2.97;3.14;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 4;Aurrera de Vitoria;Santurtzi;2.44;3.11;2.67;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 8;Mirandes B;Numancia B;1.58;3.42;5.65;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 8;Colegios Diocesanos;La Virgen;2.29;2.94;3.09;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 8;Unionistas B;Santa Marta Tormes;5.1;3.43;1.63;;upcoming
+2026-02-07T14:24:48.591472;16:00;Spain;Tercera RFEF - Group 8;Leonesa B;Arandina;2.43;3.0;2.79;;upcoming
+2026-02-07T14:24:48.591472;16:00;Switzerland;Super League Women;Basel W;Grasshopper W;2.57;3.3;2.35;;upcoming
+2026-02-07T14:24:48.591472;16:00;Switzerland;Super League Women;Young Boys W;Aarau W;1.14;6.39;13.35;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;Birmingham;Leicester;1.68;3.86;4.79;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;Coventry;Oxford Utd;1.49;4.31;6.34;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;Hull;Bristol City;2.39;3.4;2.88;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;Preston;Portsmouth;2.48;3.15;2.95;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;West Brom;Stoke;2.12;3.2;3.61;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;Championship;Wrexham;Millwall;2.63;3.26;2.66;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;AFC Wimbledon;Reading;2.7;3.26;2.51;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Bolton;Barnsley;1.63;3.96;4.81;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Huddersfield;Blackpool;1.66;3.71;4.95;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Mansfield;Exeter;2.18;3.32;3.19;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Northampton;Stevenage;3.07;3.07;2.36;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Peterborough;Wigan;2.26;3.24;3.09;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Plymouth;Lincoln;2.83;3.3;2.39;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Stockport County;Leyton Orient;1.63;3.91;4.92;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Wycombe;Doncaster;2.09;3.39;3.34;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League One;Rotherham;Cardiff;3.45;3.42;2.03;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Bristol Rovers;Chesterfield;2.37;3.39;2.76;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Cheltenham;MK Dons;4.4;3.67;1.73;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Colchester;Shrewsbury;1.69;3.55;4.92;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Fleetwood;Bromley;3.05;3.37;2.21;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Gillingham;Tranmere;1.8;3.55;4.19;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Harrogate;Cambridge Utd;5.96;3.78;1.55;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Notts Co;Barrow;1.71;3.56;4.74;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Walsall;Barnet;3.09;3.22;2.25;;upcoming
+2026-02-07T14:24:48.591472;16:01;England;League Two;Newport;Grimsby;4.38;3.75;1.72;;upcoming
+2026-02-07T14:24:48.591472;16:15;Mexico;Liga MX U21;Pachuca U21;Juarez U21;1.59;3.72;5.14;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;LaLiga;Barcelona;Mallorca;1.16;8.53;14.92;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;LaLiga2;Las Palmas;Burgos CF;1.89;3.18;4.55;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;Primera RFEF - Group 1;Arenteiro;Real Aviles;2.27;2.95;3.15;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;Primera RFEF - Group 1;Racing Club Ferrol;Lugo;2.1;2.89;3.66;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;Primera RFEF - Group 2;Antequera;Algeciras;;;;;upcoming
+2026-02-07T14:24:48.591472;16:15;Spain;Primera RFEF - Group 2;Tarazona;Sanluqueno;1.59;3.33;6.1;;upcoming
+2026-02-07T14:24:48.591472;16:30;Bulgaria;efbet League;Levski Sofia;Botev Vratsa;1.18;6.25;14.56;;upcoming
+2026-02-07T14:24:48.591472;16:30;Burkina Faso;Premier League;Vitesse;Kadiogo;2.78;2.8;2.57;;upcoming
+2026-02-07T14:24:48.591472;16:30;Burkina Faso;Premier League;AS Douanes;Majestic;2.84;2.81;2.51;;upcoming
+2026-02-07T14:24:48.591472;16:30;Germany;3. Liga;Stuttgart II;Munich 1860;2.3;3.45;2.77;;upcoming
+2026-02-07T14:24:48.591472;16:30;Israel;Ligat ha'Al;Hapoel Jerusalem;Maccabi Haifa;5.78;4.11;1.5;;upcoming
+2026-02-07T14:24:48.591472;16:30;Jordan;Premier League;Al-Faisaly Amman;Al Wehdat;2.77;2.84;2.54;;upcoming
+2026-02-07T14:24:48.591472;16:30;Malta;Challenge League;Zebbug;St. Andrews;6.21;4.08;1.42;;upcoming
+2026-02-07T14:24:48.591472;16:30;Malta;Challenge League;Mgarr;Fgura;3.06;3.36;2.06;;upcoming
+2026-02-07T14:24:48.591472;16:30;Malta;Premier League;Hibernians;Tarxien;1.53;3.89;5.13;;upcoming
+2026-02-07T14:24:48.591472;16:30;Netherlands;Eerste Divisie;Venlo;Eindhoven FC;2.18;3.79;2.84;;upcoming
+2026-02-07T14:24:48.591472;16:30;Netherlands;Eredivisie;Nijmegen;Heracles;1.4;5.05;6.93;;upcoming
+2026-02-07T14:24:48.591472;16:30;Netherlands;Eredivisie Women;Utrecht W;Den Haag W;1.46;4.25;5.54;;upcoming
+2026-02-07T14:24:48.591472;16:30;Portugal;Liga Portugal;Moreirense;Gil Vicente;3.83;3.09;2.11;;upcoming
+2026-02-07T14:24:48.591472;16:30;Portugal;Liga Portugal;Estrela;Santa Clara;4.06;2.99;2.1;;upcoming
+2026-02-07T14:24:48.591472;16:30;Portugal;Liga Portugal 2;Oliveirense;Vizela;3.73;3.38;1.93;;upcoming
+2026-02-07T14:24:48.591472;16:30;Saudi Arabia;Saudi Professional League;Al Taawon;Al Khaleej;2.4;3.36;2.7;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Segunda RFEF - Group 1;Valladolid Promesas;Real Avila;2.62;2.96;2.63;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 11;Constancia;Platges de Calvia;1.99;3.01;3.73;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 11;Llosetense;Son Cladera;1.65;3.43;4.88;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 11;Felanitx;Pena Deportiva;9.79;4.6;1.28;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 11;Binissalem;Portmany;1.75;3.1;4.78;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 15;Izarra;Valle Egues;1.62;3.59;4.87;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 17;La Almunia;Caspe;2.46;2.79;2.95;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 18;Tarancon;Villarrobledo;1.47;3.58;6.96;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 4;Touring KE;Pasaia;1.56;3.87;4.91;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 6;Atzeneta;Torrellano;2.63;2.7;2.82;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 6;Soneja;CD Bunol;2.43;2.79;3.01;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 8;Villaralbo;Mansilles;2.62;2.62;2.91;;upcoming
+2026-02-07T14:24:48.591472;16:30;Spain;Tercera RFEF - Group 8;CD Mojados;Becerril;2.64;3.28;2.37;;upcoming

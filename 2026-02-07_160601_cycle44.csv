@@ -1,0 +1,704 @@
+scraped_at;kick_off;country;league;home;away;odds_1;odds_x;odds_2;score;status
+2026-02-07T16:06:01.278007;00:00;Bolivia;Torneo Amistoso de Verano;Bolivar;The Strongest;;;;1-0;finished
+2026-02-07T16:06:01.278007;00:00;Brazil;Catarinense;Figueirense;Joinville;;;;1-0;finished
+2026-02-07T16:06:01.278007;00:00;Brazil;Mineiro;Betim;Itabirito;;;;0-2;finished
+2026-02-07T16:06:01.278007;00:00;Chile;Liga de Primera;A. Italiano;U. De Concepcion;;;;3-0;finished
+2026-02-07T16:06:01.278007;00:20;Colombia;Primera A;Dep. Pasto;Bucaramanga;;;;0-0;finished
+2026-02-07T16:06:01.278007;00:30;Brazil;Gaucho;SER Caxias;Ypiranga FC;;;;0-2;finished
+2026-02-07T16:06:01.278007;00:30;Paraguay;Copa de Primera;Sp. Luqueno;Ameliano;;;;0-1;finished
+2026-02-07T16:06:01.278007;00:30;Venezuela;Liga FUTVE;Anzoategui FC;Rayo Zuliano;;;;1-3;finished
+2026-02-07T16:06:01.278007;00:45;Mexico;Liga MX U21;Club Tijuana U21;Puebla U21;;;;1-2;finished
+2026-02-07T16:06:01.278007;01:00;Argentina;Liga Profesional;Central Cordoba;Union de Santa Fe;;;;1-0;finished
+2026-02-07T16:06:01.278007;01:00;Trinidad and Tobago;TT Premier League;La Horquetta;Central FC;;;;;upcoming
+2026-02-07T16:06:01.278007;01:30;Uruguay;Liga AUF Uruguaya;Wanderers;Defensor Sp.;;;;1-1;finished
+2026-02-07T16:06:01.278007;02:00;Guatemala;Liga Nacional;Malacateco;Municipal;;;;1-3;finished
+2026-02-07T16:06:01.278007;02:00;Honduras;Liga Nacional;Juticalpa;Genesis;;;;1-1;finished
+2026-02-07T16:06:01.278007;02:00;Mexico;Liga de Expansion MX;Tepatitlan de Morelos;Correcaminos;;;;2-1;finished
+2026-02-07T16:06:01.278007;02:00;Mexico;Liga de Expansion MX;Venados;Alebrijes Oaxaca;;;;3-3;finished
+2026-02-07T16:06:01.278007;02:00;Mexico;Liga MX;Tigres UANL;Santos Laguna;;;;5-1;finished
+2026-02-07T16:06:01.278007;02:00;Mexico;Liga MX;Necaxa;Atl. San Luis;;;;4-1;finished
+2026-02-07T16:06:01.278007;02:00;Mexico;Liga Premier Serie A;Canoneros;Montaneses;;;;0-0;finished
+2026-02-07T16:06:01.278007;02:06;Mexico;Liga MX Women;Pachuca W;Mazatlan FC W;;;;3-0;finished
+2026-02-07T16:06:01.278007;02:30;Australia & Oceania;OFC Pro League;Auckland FC 2;Solomon Kings;;;;1-3;finished
+2026-02-07T16:06:01.278007;02:30;Colombia;Primera A;Ind. Medellin;Inter Bogotá;;;;1-2;finished
+2026-02-07T16:06:01.278007;02:30;Panama;LPF;San Francisco;Independiente;;;;0-3;finished
+2026-02-07T16:06:01.278007;03:00;Costa Rica;Primera Division;Liberia;Puntarenas FC;;;;1-4;finished
+2026-02-07T16:06:01.278007;03:00;Mexico;Liga MX Women;Monterrey W;Club Tijuana W;;;;2-0;finished
+2026-02-07T16:06:01.278007;03:15;World;Club Friendly;Adelaide Croatia Raiders (Aus);NE Metrostars (Aus);;;;0-2;finished
+2026-02-07T16:06:01.278007;04:00;Mexico;Liga de Expansion MX;Zacatecas Mineros;Atl. Morelia;;;;1-1;finished
+2026-02-07T16:06:01.278007;04:06;Mexico;Liga MX;Club Tijuana;Puebla;;;;0-0;finished
+2026-02-07T16:06:01.278007;04:06;Mexico;Liga MX;Mazatlan FC;Guadalajara Chivas;;;;1-2;finished
+2026-02-07T16:06:01.278007;05:00;Australia;A-League;Auckland FC;Sydney FC;;;;1-0;finished
+2026-02-07T16:06:01.278007;05:00;Japan;J1 League;Chiba;Urawa Reds;;;;0-2;finished
+2026-02-07T16:06:01.278007;05:30;Japan;J1 League;FC Tokyo;Kashima Antlers;;;;2-1;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Tochigi City;Vegalta Sendai;;;;1-4;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Omiya Ardija;Yamaga;;;;2-1;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Yokohama FC;Montedio Yamagata;;;;1-2;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Shonan Bellmare;Blaublitz;;;;1-2;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Kofu;Fukushima Utd;;;;4-1;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Iwata;Nagano;;;;1-0;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Nara Club;Tokushima;;;;0-6;finished
+2026-02-07T16:06:01.278007;06:00;Japan;J2/J3 League;Giravanz Kitakyushu;Gainare Tottori;;;;1-3;finished
+2026-02-07T16:06:01.278007;06:30;Australia & Oceania;OFC Pro League;PNG Hekari;South Island United;;;;1-2;finished
+2026-02-07T16:06:01.278007;07:00;Australia;A-League;Brisbane Roar;Central Coast Mariners;;;;1-2;finished
+2026-02-07T16:06:01.278007;07:30;Australia;NPL NSW;NWS Spirit;Sutherland Sharks;;;;1-0;finished
+2026-02-07T16:06:01.278007;08:00;Australia;NSW League One;Bankstown City Lions;Rydalmere Lions;;;;4-5;finished
+2026-02-07T16:06:01.278007;08:00;Hong Kong;Senior Shield;North District;Tai Po;;;;2-3;finished
+2026-02-07T16:06:01.278007;08:00;Japan;J1 League;Cerezo Osaka;Gamba Osaka;;;;0-1;finished
+2026-02-07T16:06:01.278007;08:00;Philippines;PFL;Kaya;Don Bosco Garelli;;;;6-0;finished
+2026-02-07T16:06:01.278007;08:00;Taiwan;Mulan Football League Women;Valkyrie W;Kaohsiung W;;;;0-3;finished
+2026-02-07T16:06:01.278007;08:00;Taiwan;Mulan Football League Women;Taichung Blue W;AC Taipei W;;;;2-1;finished
+2026-02-07T16:06:01.278007;08:30;Australia;NPL NSW;St George Saints;Wollongong Wolves;;;;3-0;finished
+2026-02-07T16:06:01.278007;08:45;Australia;NSW League One;Northern Tigers;Canterbury Bankstown;;;;3-2;finished
+2026-02-07T16:06:01.278007;09:00;Australia;NPL NSW;Marconi Stallions;APIA Leichhardt;;;;2-1;finished
+2026-02-07T16:06:01.278007;09:00;Australia;NSW League One;Bulls Academy;Inter Lions;;;;2-0;finished
+2026-02-07T16:06:01.278007;09:00;South Africa;Diski Challenge;Siwelele U23;Amazulu U23;;;;1-1;finished
+2026-02-07T16:06:01.278007;09:00;South Africa;Diski Challenge;Mamelodi Sundowns U23;Sekhukhune U23;;;;2-0;finished
+2026-02-07T16:06:01.278007;09:00;South Africa;Diski Challenge;Magesi U23;Richards Bay U23;;;;0-1;finished
+2026-02-07T16:06:01.278007;09:00;South Africa;Diski Challenge;Durban City U23;Polokwane U23;;;;0-0;finished
+2026-02-07T16:06:01.278007;09:00;South Africa;Diski Challenge;Chippa Utd. U23;Marumo Gallants U23;;;;;upcoming
+2026-02-07T16:06:01.278007;09:00;World;Club Friendly;Kolos Kovalivka (Ukr);LNZ Cherkasy (Ukr);;;;0-1;finished
+2026-02-07T16:06:01.278007;09:15;Australia;NSW League One;Dulwich Hill;Hakoah Sydney;;;;1-1;finished
+2026-02-07T16:06:01.278007;09:30;Australia;A-League Women;Melbourne Victory W;Newcastle W;;;;2-1;finished
+2026-02-07T16:06:01.278007;09:30;Indonesia;Super League;FC Bhayangkara;Borneo;;;;1-2;finished
+2026-02-07T16:06:01.278007;09:30;Indonesia;Super League;Persik Kediri;Dewa United;;;;2-1;finished
+2026-02-07T16:06:01.278007;09:30;Laos;Lao League;GB FC;Young Elephant;;;;0-1;finished
+2026-02-07T16:06:01.278007;09:35;Australia;A-League;WS Wanderers;Melbourne City;;;;1-1;finished
+2026-02-07T16:06:01.278007;10:00;Malaysia;MFL Challenge Cup;Imigresen;Kelantan The Real Warriors;;;;1-2;finished
+2026-02-07T16:06:01.278007;10:00;Vietnam;V.League 2;Bac Ninh;Long An;;;;2-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Sturm Graz II (Aut);Taborsko (Cze);;;;1-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Hradec Kralove B (Cze);Dukla Prague B (Cze);;;;1-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Kosmonosy (Cze);Jablonec B (Cze);;;;2-3;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Meteor Prague (Cze);Zapy (Cze);;;;1-4;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Polanka nad Odrou (Cze);Brumov (Cze);;;;1-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Zlin B (Cze);Uhersky Brod (Cze);;;;2-0;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Slavia Prague U20 (Cze);Pardubice B (Cze);;;;0-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Pohronie (Svk);Banik Prievidza (Svk);;;;2-0;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Beltinci (Slo);Varteks Varazdin (Cro);;;;1-1;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;Din. Minsk (Blr);Slutsk (Blr);;;;5-0;finished
+2026-02-07T16:06:01.278007;10:00;World;Club Friendly;TSV Grafenstein (Aut);ASKO Wolfnitz (Aut);;;;1-1;finished
+2026-02-07T16:06:01.278007;10:30;World;Club Friendly;Varnsdorf (Cze);Hradek nad Nisou (Cze);;;;3-1;finished
+2026-02-07T16:06:01.278007;10:30;World;Club Friendly;Brozany (Cze);Admira Prague (Cze);;;;2-1;finished
+2026-02-07T16:06:01.278007;10:45;Philippines;PFL;Tuloy;Philippine Army;;;;6-2;finished
+2026-02-07T16:06:01.278007;11:00;Greece;Division A Women;OFI Crete W;Atromitou W;;;;3-0;finished
+2026-02-07T16:06:01.278007;11:00;Italy;Primavera 2;Ascoli U19;Salernitana U19;;;;4-2;finished
+2026-02-07T16:06:01.278007;11:00;Italy;Primavera 2;Palermo U19;Benevento U19;;;;2-2;finished
+2026-02-07T16:06:01.278007;11:00;Portugal;Liga Revelacao U23;Maritimo U23;Gil Vicente U23;;;;0-1;finished
+2026-02-07T16:06:01.278007;11:00;South Africa;Diski Challenge;Golden Arrows U23;Stellenbosch U23;;;;2-1;finished
+2026-02-07T16:06:01.278007;11:00;Taiwan;Mulan Football League Women;Taipei Bravo W;Taichung Sakura W;;;;0-1;finished
+2026-02-07T16:06:01.278007;11:00;Taiwan;Mulan Football League Women;Hualien W;Hang Yuan W;;;;0-2;finished
+2026-02-07T16:06:01.278007;11:00;Vietnam;V.League 2;Quang Ninh;Van Hien;;;;1-1;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Brno B (Cze);Ruzomberok B (Svk);;;;2-1;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Puchov (Svk);Kromeriz (Cze);;;;1-0;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Norrby (Swe);Onsala (Swe);;;;1-0;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;SK Hranice (Cze);Valasske Mezirici (Cze);;;;5-1;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;I. Bratislava (Svk);Hodonin (Cze);;;;5-3;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Meyrin (Sui);Bavois (Sui);;;;1-0;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Chindia Targoviste (Rou);FC Voluntari (Rou);;;;0-2;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Nove Mesto na Morave (Cze);Caslav (Cze);;;;1-1;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;FK Humenne (Svk);Slavia TU Kosice (Svk);;;;0-3;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Concordia (Rou);Tunari (Rou);;;;0-1;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Austria Vienna (Am) (Aut);Traiskirchen (Aut);;;;8-4;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Bjelovar (Cro);Zdralovi (Cro);;;;0-2;finished
+2026-02-07T16:06:01.278007;11:00;World;Club Friendly;Kuressaare (Est);Nomme Utd (Est);;;;3-3;finished
+2026-02-07T16:06:01.278007;11:30;Azerbaijan;I Liqa;Shimal;Mingachevir;;;;0-3;finished
+2026-02-07T16:06:01.278007;11:30;Bulgaria;efbet League;Cherno More;Spartak Varna;;;;0-0;finished
+2026-02-07T16:06:01.278007;11:30;Italy;Primavera 2;Como U19;Udinese U19;;;;2-2;finished
+2026-02-07T16:06:01.278007;11:30;Italy;Primavera 2;Sudtirol U19;Sampdoria U19;;;;0-2;finished
+2026-02-07T16:06:01.278007;11:30;Italy;Primavera 2;Crotone U19;Pisa U19;;;;2-2;finished
+2026-02-07T16:06:01.278007;11:30;Spain;Primera Federacion Women;Atl. Madrid B W;Real Madrid B W;;;;1-0;finished
+2026-02-07T16:06:01.278007;11:30;Spain;Primera Federacion Women;Alaves W;Barcelona B W;;;;1-2;finished
+2026-02-07T16:06:01.278007;11:30;Turkey;1. Lig;Sariyer;Sivasspor;;;;1-0;finished
+2026-02-07T16:06:01.278007;11:30;Turkey;1. Lig;Hatayspor;Erokspor;;;;0-5;finished
+2026-02-07T16:06:01.278007;11:30;World;Club Friendly;Flora (Est);Ogre United (Lat);;;;1-0;finished
+2026-02-07T16:06:01.278007;11:30;World;Club Friendly;Tychy (Pol);Bielsko-Biala (Pol);;;;0-2;finished
+2026-02-07T16:06:01.278007;11:35;World;Club Friendly;Atus Ferlach (Aut);Annabichler (Aut);;;;3-0;finished
+2026-02-07T16:06:01.278007;12:00;Burundi;Primus League;Dynamik;Le Messager Ngozi;;;;1-3;finished
+2026-02-07T16:06:01.278007;12:00;Cambodia;CPL;Tiffy Army;Kirivong Sok Sen Chey;;;;0-4;finished
+2026-02-07T16:06:01.278007;12:00;Cambodia;CPL;Phnom Penh Crown;NagaWorld;;;;2-1;finished
+2026-02-07T16:06:01.278007;12:00;Czech Republic;Czech Cup Women;Sparta Prague W;Liberec W;;;;5-2;finished
+2026-02-07T16:06:01.278007;12:00;Greece;Gamma Ethniki - Group 3;Lefkimmi;Anagennisi Schimatariou;;;;0-0;finished
+2026-02-07T16:06:01.278007;12:00;Greece;Gamma Ethniki - Group 5;Afantou;Asteras Kaisarianis;;;;3-0;finished
+2026-02-07T16:06:01.278007;12:00;Iceland;League Cup;Vikingur Reykjavik;Njardvik;;;;1-1;finished
+2026-02-07T16:06:01.278007;12:00;Portugal;Campeonato Nacional U19;Rio Ave U19;Benfica U19;;;;1-1;finished
+2026-02-07T16:06:01.278007;12:00;Portugal;Liga Portugal 2;Lusitania FC;Felgueiras;;;;2-1;finished
+2026-02-07T16:06:01.278007;12:00;Portugal;Liga Revelacao U23;Portimonense U23;Rio Ave U23;;;;1-3;finished
+2026-02-07T16:06:01.278007;12:00;Romania;Superliga;Unirea Slobozia;Farul Constanta;;;;2-1;finished
+2026-02-07T16:06:01.278007;12:00;Seychelles;Premier League;Lightstars;Real Maldives;;;;1-1;finished
+2026-02-07T16:06:01.278007;12:00;Spain;Liga F Women;Eibar W;Granada CF W;;;;0-2;finished
+2026-02-07T16:06:01.278007;12:00;Spain;Tercera RFEF - Group 12;Real Union Tenerife;Yaiza;;;;2-0;finished
+2026-02-07T16:06:01.278007;12:00;Spain;Tercera RFEF - Group 4;Eibar C;UD Aretxabaleta;;;;4-2;finished
+2026-02-07T16:06:01.278007;12:00;Vietnam;V.League 1;Phu Dong Ninh Binh;Gia Lai;;;;1-2;finished
+2026-02-07T16:06:01.278007;12:00;Vietnam;V.League 1;Binh Duong;PVF-CAND;;;;1-2;finished
+2026-02-07T16:06:01.278007;12:00;Vietnam;V.League 2;Quy Nhon United;Xuan Thien Phu Tho;;;;2-0;finished
+2026-02-07T16:06:01.278007;12:00;World;Club Friendly;Karpaty Lviv (Ukr);GAIS (Swe);;;;0-1;finished
+2026-02-07T16:06:01.278007;12:00;World;Club Friendly;Narva (Est);Paide (Est);;;;1-1;finished
+2026-02-07T16:06:01.278007;12:00;World;Club Friendly;Polkowice (Pol);Kluczbork (Pol);;;;;upcoming
+2026-02-07T16:06:01.278007;12:00;World;Club Friendly;Furstenfeld (Aut);Gleisdorf (Aut);;;;1-2;finished
+2026-02-07T16:06:01.278007;12:00;World;Club Friendly;Sportunion Mauer (Aut);Ried (Am) (Aut);;;;2-3;finished
+2026-02-07T16:06:01.278007;12:15;World;Club Friendly;FBK Karlstad (Swe);Enkopings SK (Swe);;;;2-1;finished
+2026-02-07T16:06:01.278007;12:15;World;Club Friendly;Pribram (Cze);Pisek (Cze);;;;2-0;finished
+2026-02-07T16:06:01.278007;12:30;Iran;Persian Gulf Pro League;Aluminium Arak;Zob Ahan;;;;1-0;finished
+2026-02-07T16:06:01.278007;12:30;Italy;Serie A Women;Genoa W;Lazio W;;;;2-5;finished
+2026-02-07T16:06:01.278007;12:30;Italy;Serie A Women;Sassuolo W;Parma W;;;;1-0;finished
+2026-02-07T16:06:01.278007;12:30;Singapore;Premier League;Balestier Khalsa;Tampines;;;;0-3;finished
+2026-02-07T16:06:01.278007;12:30;Turkey;Super Lig;Karagumruk;Antalyaspor;;;;1-0;finished
+2026-02-07T16:06:01.278007;12:45;Hungary;NB I.;DVTK;Gyor;;;;1-1;finished
+2026-02-07T16:06:01.278007;12:45;World;Club Friendly;A. Lustenau (Aut);Illertissen (Ger);;;;1-2;finished
+2026-02-07T16:06:01.278007;13:00;Czech Republic;Czech Cup Women;Lok. Brno W;Plzen W;;;;1-5;finished
+2026-02-07T16:06:01.278007;13:00;England;Premier League 2;Reading U21;Stoke City U21;;;;3-0;finished
+2026-02-07T16:06:01.278007;13:00;England;WSL;Leicester W;Manchester Utd W;;;;0-2;finished
+2026-02-07T16:06:01.278007;13:00;Finland;Liiga Cup;HJK;Gnistan;;;;3-1;finished
+2026-02-07T16:06:01.278007;13:00;Finland;Liiga Cup;TPS;Inter Turku;;;;0-3;finished
+2026-02-07T16:06:01.278007;13:00;Germany;2. Bundesliga;Elversberg;Hertha Berlin;;;;0-3;finished
+2026-02-07T16:06:01.278007;13:00;Germany;2. Bundesliga;Paderborn;Nurnberg;;;;2-1;finished
+2026-02-07T16:06:01.278007;13:00;Germany;2. Bundesliga;Schalke;SG Dynamo Dresden;;;;2-2;finished
+2026-02-07T16:06:01.278007;13:00;Germany;Oberliga Bremen;Blumenthaler;Habenhauser;;;;;upcoming
+2026-02-07T16:06:01.278007;13:00;Germany;Oberliga Bremen;Geestemunde;Eiche Horn;;;;;upcoming
+2026-02-07T16:06:01.278007;13:00;Iceland;League Cup;Aegir;Vestri;;;;1-2;finished
+2026-02-07T16:06:01.278007;13:00;Iceland;League Cup;KR Reykjavik;Grindavik;;;;6-1;finished
+2026-02-07T16:06:01.278007;13:00;Indonesia;Super League;Persijap Jepara;Madura United;;;;1-0;finished
+2026-02-07T16:06:01.278007;13:00;Indonesia;Super League;Bali United;Persebaya;;;;1-3;finished
+2026-02-07T16:06:01.278007;13:00;Kosovo;Superliga;Ferizaj;Drita;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:00;Kosovo;Superliga;Dukagjini;Prishtina;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:00;Kosovo;Superliga;Drenica;KF Llapi;;;;1-1;finished
+2026-02-07T16:06:01.278007;13:00;Lesotho;Premier League;LU FC;Matlama;;;;1-1;finished
+2026-02-07T16:06:01.278007;13:00;Seychelles;Premier League;Bazar Brothers;Anse Reunion;;;;1-2;finished
+2026-02-07T16:06:01.278007;13:00;Spain;Tercera RFEF - Group 12;Panaderia;San Bartolome;;;;0-0;finished
+2026-02-07T16:06:01.278007;13:00;Syria;Premier League;Horriya;Foutoua;;;;1-0;finished
+2026-02-07T16:06:01.278007;13:00;Syria;Premier League;Al Karamah;Hottin;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Falkenberg (Swe);Ljungskile (Swe);;;;1-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Helsingborg (Swe);Hillerod (Den);;;;2-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Vasteras SK (Swe);Djurgarden (Swe);;;;0-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;FK Panevezys (Ltu);Metta (Lat);;;;2-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Hostoun (Cze);Banik Most-Sous (Cze);;;;0-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Blansko (Cze);Unicov (Cze);;;;2-0;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Varberg (Swe);Oddevold (Swe);;;;0-0;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Borac 1926 (Srb);Trayal Krusevac (Srb);;;;2-0;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Ryazan (Rus);Vladimir (Rus);;;;2-2;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly;Sutjeska (Mne);Otrant (Mne);;;;1-1;finished
+2026-02-07T16:06:01.278007;13:00;World;Club Friendly Women;Czarni Sosnowiec W (Pol);Rekord Bielsko-Biala W (Pol);;;;5-0;finished
+2026-02-07T16:06:01.278007;13:15;Lebanon;Premier League;Al Riyadi Abbasiyah;Al-Mabarrah;;;;0-0;finished
+2026-02-07T16:06:01.278007;13:15;Malaysia;Malaysia Cup;DPMM;Kuching City FC;;;;1-3;finished
+2026-02-07T16:06:01.278007;13:15;Vietnam;V.League 1;Hanoi FC;Hai Phong;;;;2-0;finished
+2026-02-07T16:06:01.278007;13:30;Albania;Abissnet Superiore;KF Tirana;Dinamo Tirana;;;;1-1;finished
+2026-02-07T16:06:01.278007;13:30;Albania;Kategoria e Parë;Apolonia Fier;Pogradeci;;;;2-2;finished
+2026-02-07T16:06:01.278007;13:30;Albania;Kategoria e Parë;Korabi Peshkopi;Skenderbeu;;;;0-0;finished
+2026-02-07T16:06:01.278007;13:30;Albania;Kategoria e Parë;Kastrioti;Kukesi;;;;2-1;finished
+2026-02-07T16:06:01.278007;13:30;Albania;Kategoria e Parë;Lushnja;Laci;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:30;Belgium;Super League Women;Leuven W;Waregem W;;;;2-0;finished
+2026-02-07T16:06:01.278007;13:30;England;Premier League;Manchester Utd;Tottenham;;;;2-0;finished
+2026-02-07T16:06:01.278007;13:30;England;Premier League 2;Wolves U21;Ipswich U21;;;;3-4;finished
+2026-02-07T16:06:01.278007;13:30;Finland;Liiga Cup;SJK;KuPS;;;;3-0;finished
+2026-02-07T16:06:01.278007;13:30;Germany;Oberliga NOFV- Sud;Bautzen;Halle;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Germany;Oberliga NOFV- Sud;Plauen;RSV Eintracht;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Germany;Oberliga NOFV- Sud;Stendal;Sandersdorf;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Germany;Oberliga NOFV- Sud;Auerbach;Freital;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Iran;Persian Gulf Pro League;Mes Rafsanjan;Esteghlal Khuzestan;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:30;Libya;Premier League;Al-Suqoor;Al Hilal Benghazi;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Malawi;Castel Challenge Cup;Dedza Dynamos;Blue Eagles;;;;;upcoming
+2026-02-07T16:06:01.278007;13:30;Norway;OBOS Supercup;Honefoss;Lokomotiv Oslo;;;;7-0;finished
+2026-02-07T16:06:01.278007;13:30;Wales;Cymru Premier;TNS;Penybont;;;;6-0;finished
+2026-02-07T16:06:01.278007;13:30;World;Club Friendly;Etar (Bul);Spartak Pleven (Bul);;;;1-2;finished
+2026-02-07T16:06:01.278007;13:30;World;Club Friendly;Ludmannsdorf (Aut);SAK Klagenfurt (Aut);;;;1-4;finished
+2026-02-07T16:06:01.278007;13:31;England;Championship;Derby;Ipswich;;;;1-2;finished
+2026-02-07T16:06:01.278007;13:31;England;Championship;Norwich;Blackburn;;;;2-0;finished
+2026-02-07T16:06:01.278007;13:31;England;Championship;Southampton;Watford;;;;1-0;finished
+2026-02-07T16:06:01.278007;13:31;England;League One;Luton;Bradford City;;;;2-1;finished
+2026-02-07T16:06:01.278007;13:31;England;League One;Port Vale;Burton;;;;2-2;finished
+2026-02-07T16:06:01.278007;13:31;England;League Two;Crawley;Crewe;;;;0-1;finished
+2026-02-07T16:06:01.278007;13:31;England;League Two;Swindon;Oldham;;;;3-0;finished
+2026-02-07T16:06:01.278007;14:00;Africa;CAF Champions League;Power Dynamos (Zam);Berkane (Mar);;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Algeria;Ligue 2;Annaba;Bordj Menail;;;;1-0;finished
+2026-02-07T16:06:01.278007;14:00;Austria;Bundesliga Women;Austria Vienna W;St. Polten W;;;;2-1;finished
+2026-02-07T16:06:01.278007;14:00;Bulgaria;efbet League;Lok. Sofia;Ludogorets;;;;1-3;finished
+2026-02-07T16:06:01.278007;14:00;Burundi;Primus League;Garage Express;Olympic S.;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;Nea Salamis;Omonia 29th May;;;;2-1;finished
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;M.E.A.P. Nisou;Karmiotissa;;;;1-3;finished
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;PAEEK;Doxa;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;Digenis Akritas;Kitiou;;;;1-5;finished
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;Achyronas-Onisilos;Ethnikos Latsion;;;;1-1;finished
+2026-02-07T16:06:01.278007;14:00;Cyprus;Division 2;Apea Akrotiriou;Halkanoras;;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;Czech Republic;Czech Cup Women;Slavia Prague W;Ostrava W;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Finland;Ykkosliigacup;Jippo;Klubi 04;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;France;Ligue 2;Le Mans;Laval;;;;1-1;finished
+2026-02-07T16:06:01.278007;14:00;France;Ligue 2;Nancy;Troyes;;;;2-1;finished
+2026-02-07T16:06:01.278007;14:00;France;Premiere Ligue Women;Lens W;Fleury 91 W;;;;0-2;finished
+2026-02-07T16:06:01.278007;14:00;Germany;3. Liga;Ingolstadt;Cottbus;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;3. Liga;Aue;Saarbrucken;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;3. Liga;VfL Osnabruck;TSV Havelse;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;3. Liga;Wehen;Schweinfurt;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;3. Liga;Regensburg;Viktoria Koln;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;Oberliga Bremen;OSC Bremerhaven;Woltmershausen;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Oberliga Bremen;Aumund-Vegesack;Vatan Bremen;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Oberliga Westfalen;Turkspor Dortmund;ASC 09 Dortmund;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Oberliga Westfalen;Vreden;Clarholz;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga Nordost;Altglienicke;Eilenburg;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga Nordost;BFC Preussen;Luckenwalde;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga Nordost;Hallescher;Erfurt;;;;1-0;finished
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga West;Lotte;Schalke II;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga West;B. Monchengladbach II;SSVg Velbert;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Germany;Regionalliga West;Bochum II;Rodinghausen;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 1;Doxa Dramas;Panthrakikos;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 1;Iraklis Thermaikou;Poseidonas Michanionas;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 2;Pierikos;Veria;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 3;Proodos Rogon;Elassona;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 3;Lamia;Anthoupoli;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 3;Tilikratis L.;Nea Selefkia;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 3;Aris Filiaton;Asteras Stavrou;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 3;AO Trikala;Anagennisi Arta;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 4;Panachaiki;Panegialios FC;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 4;Pelopas Kiatou;Ermis Meligous;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 5;Aris Petroupolis;Nea Artaki;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 6;Chaidari;AO Ilisiakos;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Greece;Gamma Ethniki - Group 6;Kyanos A. V.;Aias;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Hungary;NB II.;BVSC-Zuglo;Csakvari;;;;1-1;finished
+2026-02-07T16:06:01.278007;14:00;Israel;Ligat ha'Al;Ironi Tiberias;Hapoel Tel Aviv;;;;0-2;finished
+2026-02-07T16:06:01.278007;14:00;Italy;Primavera 2;Cosenza U19;Empoli U19;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Jordan;Premier League;Al Jazeera Amman;Al Ahli;;;;1-2;finished
+2026-02-07T16:06:01.278007;14:00;Libya;Premier League;Al Borouq;Military Union;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Malaysia;MFL Challenge Cup;Kelantan Red Warrior;Penang;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Malta;Challenge League;Sirens;Zurrieq;;;;1-0;finished
+2026-02-07T16:06:01.278007;14:00;Malta;Challenge League;Birzebbuga;Santa Lucia;;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;Norway;OBOS Supercup;Lorenskog;Eik-Tonsberg;;;;3-1;finished
+2026-02-07T16:06:01.278007;14:00;Norway;OBOS Supercup;Asker;Ull/Kisa;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Norway;OBOS Supercup;Baerum Sportsklubb;Grorud;;;;1-1;finished
+2026-02-07T16:06:01.278007;14:00;Romania;Superliga;Csikszereda M. Ciuc;UTA Arad;;;;2-0;finished
+2026-02-07T16:06:01.278007;14:00;Rwanda;Premier League;Etincelles;Musanze;;;;1-0;finished
+2026-02-07T16:06:01.278007;14:00;Rwanda;Premier League;Kiyovu;Mukura Victory Sports;;;;3-1;finished
+2026-02-07T16:06:01.278007;14:00;Rwanda;Premier League;Bugesera;APR;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Serbia;Mozzart Bet Super Liga;Javor;TSC;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Serbia;Mozzart Bet Super Liga;Radnik;Partizan;;;;2-3;finished
+2026-02-07T16:06:01.278007;14:00;South Africa;Nedbank Cup;Tshakhuma;Orlando Pirates;;;;1-4;finished
+2026-02-07T16:06:01.278007;14:00;South Africa;Nedbank Cup;Highbury;Sekhukhune;;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;Spain;LaLiga;Rayo Vallecano;Oviedo;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Spain;LaLiga2;Andorra;Real Sociedad B;;;;1-2;finished
+2026-02-07T16:06:01.278007;14:00;Spain;Primera RFEF - Group 1;Ath Bilbao B;Tenerife;;;;0-0;finished
+2026-02-07T16:06:01.278007;14:00;Tanzania;Ligi Kuu Bara;TRA United;Mbeya City;;;;0-2;finished
+2026-02-07T16:06:01.278007;14:00;Tunisia;Ligue Professionnelle 1;Etoile Sahel;Monastir;;;;1-0;finished
+2026-02-07T16:06:01.278007;14:00;Tunisia;Ligue Professionnelle 1;Zarzis;AS Gabes;;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;Tunisia;Ligue Professionnelle 1;AS Marsa;JS Kairouan;;;;1-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Benatky n. Jiz. (Cze);Aritma Prague (Cze);;;;2-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Neusiedl (Aut);Mattersburg SV 2020 (Aut);;;;6-5;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Wiener Viktoria (Aut);Dietach (Aut);;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;FK Rostov (Rus);Qingdao West Coast (Chn);;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Strommen (Nor);Kjelsas (Nor);;;;3-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Slask Wroclaw II (Pol);Slavia Prague B (Cze);;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Orgryte (Swe);Oster (Swe);;;;1-1;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Sandefjord (Nor);Skeid (Nor);;;;2-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Elfsborg (Swe);Fredrikstad (Nor);;;;0-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Ol. Grudziadz (Pol);Elana Torun (Pol);;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Biel (Sui);Courtetelle (Sui);;;;3-1;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Jelgava (Lat);Kalju (Est);;;;0-2;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Spartak Moscow (Rus);Dalian Yingbo (Chn);;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Banovici (Bih);Cibalia (Cro);;;;0-4;finished
+2026-02-07T16:06:01.278007;14:00;World;Club Friendly;Segesta (Cro);Karlovac (Cro);;;;0-1;finished
+2026-02-07T16:06:01.278007;14:00;World;Friendly International Women;India W;Csikszereda M. Ciuc W;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Zambia;Super League;Green Eagles;NAPSA Stars;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Zambia;Super League;Green Buffaloes;Nkwazi;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Zambia;Super League;Kabwe;Kansanshi;;;;;upcoming
+2026-02-07T16:06:01.278007;14:00;Zambia;Super League;Zanaco;MUZA;;;;;upcoming
+2026-02-07T16:06:01.278007;14:30;Germany;Oberliga Niedersachsen;Wetschen;Wilhelmshaven;;;;;upcoming
+2026-02-07T16:06:01.278007;14:30;Italy;Primavera 2;Cittadella U19;Reggiana U19;;;;;upcoming
+2026-02-07T16:06:01.278007;14:30;Libya;Premier League;Al Qadisiyah;Al Watan;;;;;upcoming
+2026-02-07T16:06:01.278007;14:30;Netherlands;Derde Divisie;Harkemase Boys;VV DOVO;;;;;upcoming
+2026-02-07T16:06:01.278007;14:45;Burundi;Primus League;Muzinga;Royal Vision;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Botswana;Premier League;Matebele;Black Lions;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Lesotho;Premier League;Linare;Lijabatho;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Lesotho;Premier League;Liphakoe;Lifofane;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Morocco;Botola 2;Jeunesse Massira;Wydad Fes;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Morocco;Botola 2;US Boujaad;Chabab Benguerir;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Morocco;Botola 2;Mouloudia Oujda;Amal Tiznit;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Morocco;Botola 2;Jeunesse Sportive Soualem;KAC Kenitra;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Wales;Cymru North;Brickfield;Airbus;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Wales;Cymru South;Trefelin;Cardiff Draconians;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Wales;Cymru South;Ynyshir Albions;Llantwit Major;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;World;Club Friendly;Pari NN (Rus);Yenisey (Rus);;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;World;Club Friendly Women;Stabaek W (Nor);Brondby W (Den);;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Zambia;Super League;Green Eagles;Kansanshi;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Zambia;Super League;Mufulira;MUZA;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Zambia;Super League;Mutondo Stars;Prison Leopards;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Zambia;Super League;Power Dynamos;Nchanga Rangers;;;;;upcoming
+2026-02-07T16:06:01.278007;15:00;Zambia;Super League;Zanaco;Nkana;;;;;upcoming
+2026-02-07T16:06:01.278007;15:30;Lesotho;Premier League;Bantu;Defence Force;;;;;upcoming
+2026-02-07T16:06:01.278007;15:30;Spain;Tercera RFEF - Group 11;Mercadal;Rotlet Molinar;;;;;upcoming
+2026-02-07T16:06:01.278007;15:30;Wales;Cymru North;Penrhyncoch;Gresford;;;;;upcoming
+2026-02-07T16:06:01.278007;15:30;Wales;Cymru North;Llandudno;Guilsfield;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Belgium;Super League Women;Club Brugge W;Gent W;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Isthmian League Premier Division;Chatham;Chichester;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Isthmian League Premier Division;Cheshunt;Dartford;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Isthmian League Premier Division;Welling;Carshalton;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Isthmian League Premier Division;Wingate & Finchley;Canvey;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League;Brackley Town;Solihull Moors;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League;Gateshead;Braintree;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League;Woking;Boreham Wood;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League North;Alfreton;Buxton;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League North;Hereford;AFC Fylde;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League North;South Shields;Macclesfield;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League North;Spennymoor;Kidderminster;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League North;Merthyr Town;Chorley;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Bath;Hemel Hempstead;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Chelmsford;AFC Totton;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Chesham;Eastbourne Boro;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Enfield Town;Horsham FC;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Maidstone;Slough;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Torquay;Dorking;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;National League South;Weston-super-Mare;Tonbridge;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;NPL Premier Division;Workington;Ilkeston;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Alvechurch;St. Ives;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Bishop's Stortford;Worcester;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Bromsgrove;Harborough;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Halesowen;Banbury;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Kettering;Redditch;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Stourbridge;Needham Market;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier Central;Stratford;Stamford;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier South;Hanwell Town;Sholing;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;England;Southern League Premier South;Taunton;Farnham;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Mexico;Liga MX U21;Toluca U21;Cruz Azul U21;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Mexico;Liga MX U21;Atlas U21;UNAM Pumas U21;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Mexico;Liga MX U21;Club America U21;Monterrey U21;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Nigeria;NPFL;Bendel;Enyimba;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Northern Ireland;Irish Cup;Glentoran;Drumaness;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Northern Ireland;NIFL Championship;Newington;Dundela;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Portugal;Campeonato de Portugal - Group B;Vila Mea;Salgueiros;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Portugal;Campeonato de Portugal - Group D;Serpa;Moncarapachense;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Portugal;Campeonato Nacional U19;Mafra U19;Torreense U19;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Challenge Cup;St Johnstone;Ayr;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Brora Rangers;Strathspey Thistle;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Clachnacuddin;Buckie Thistle;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Deveronvale;Rothes;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Formartine Utd;Banks O' Dee;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Huntly;Brechin;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Keith;Forres Mechanics;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Lossiemouth;Fraserburgh;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Nairn County;Wick Academy;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Highland League;Turriff Utd;Inverurie;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;League One;Peterhead;Alloa;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;League Two;Stranraer;Annan;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Bo'ness United;Caledonian Braves;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Bonnyrigg Rose;East Stirlingshire;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Celtic B;Cumbernauld Colts;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Civil Service Strollers;Gretna 2008;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Gala Fairydean;Cowdenbeath;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Linlithgow Rose;Hearts B;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Stirling University;Broxburn Athletic;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Lowland League;Berwick;Clydebank FC;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Scotland;Scottish Cup;Dundee Utd;Spartans;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Serbia;Mozzart Bet Super Liga;Crvena zvezda;Novi Pazar;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Spain;Tercera RFEF - Group 11;Inter Ibiza;Alcudia;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Spain;Tercera RFEF - Group 11;Manacor;Collerense;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Spain;Tercera RFEF - Group 17;Robres;UD Casetas;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Spain;Tercera RFEF - Group 4;Aurrera de Vitoria;Santurtzi;;;;;upcoming
+2026-02-07T16:06:01.278007;16:00;Spain;Tercera RFEF - Group 8;Colegios Diocesanos;La Virgen;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Mexico;Liga MX U21;Pachuca U21;Juarez U21;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;LaLiga;Barcelona;Mallorca;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;LaLiga2;Las Palmas;Burgos CF;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;Primera RFEF - Group 1;Arenteiro;Real Aviles;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;Primera RFEF - Group 1;Racing Club Ferrol;Lugo;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;Primera RFEF - Group 2;Antequera;Algeciras;;;;;upcoming
+2026-02-07T16:06:01.278007;16:15;Spain;Primera RFEF - Group 2;Tarazona;Sanluqueno;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Bulgaria;efbet League;Levski Sofia;Botev Vratsa;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Burkina Faso;Premier League;Vitesse;Kadiogo;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Burkina Faso;Premier League;AS Douanes;Majestic;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Germany;3. Liga;Stuttgart II;Munich 1860;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Israel;Ligat ha'Al;Hapoel Jerusalem;Maccabi Haifa;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Jordan;Premier League;Al-Faisaly Amman;Al Wehdat;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Malta;Challenge League;Zebbug;St. Andrews;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Malta;Challenge League;Mgarr;Fgura;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Malta;Premier League;Hibernians;Tarxien;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Netherlands;Eerste Divisie;Venlo;Eindhoven FC;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Netherlands;Eredivisie;Nijmegen;Heracles;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Netherlands;Eredivisie Women;Utrecht W;Den Haag W;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Portugal;Liga Portugal;Moreirense;Gil Vicente;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Portugal;Liga Portugal;Estrela;Santa Clara;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Portugal;Liga Portugal 2;Oliveirense;Vizela;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Saudi Arabia;Saudi Professional League;Al Taawon;Al Khaleej;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Segunda RFEF - Group 1;Valladolid Promesas;Real Avila;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 11;Constancia;Platges de Calvia;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 11;Llosetense;Son Cladera;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 11;Felanitx;Pena Deportiva;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 11;Binissalem;Portmany;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 15;Izarra;Valle Egues;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 17;La Almunia;Caspe;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 18;Tarancon;Villarrobledo;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 4;Touring KE;Pasaia;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 6;Atzeneta;Torrellano;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 6;Soneja;CD Bunol;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 8;Villaralbo;Mansilles;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;Spain;Tercera RFEF - Group 8;CD Mojados;Becerril;;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;World;Club Friendly;Harju JK Laagri (Est);Valmiera (Lat);;;;;upcoming
+2026-02-07T16:06:01.278007;16:30;World;Club Friendly;Siauliai FA (Ltu);BFC Daugavpils (Lat);;;;;upcoming
+2026-02-07T16:06:01.278007;16:45;Oman;Professional League;Oman Club;Al-Rustaq;;;;;upcoming
+2026-02-07T16:06:01.278007;16:45;Spain;Tercera RFEF - Group 1;Celtiga;Estradense;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Africa;CAF Champions League;Petro Atletico (Ang);Simba (Tan);;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Africa;CAF Confederation Cup;Azam (Tan);Maniema (Drc);;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Austria;Bundesliga;LASK;Tirol;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Austria;Bundesliga;SK Rapid;Hartberg;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Bahrain;Premier League;Malkia;Al-Muharraq;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Finland;Liiga Cup;VPS;Ilves;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;France;Ligue 1;Lens;Rennes;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;France;National 2 - Group A;Lorient II;Chauray;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;France;National 2 - Group B;Feignies-Aulnoye;Biesheim;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;France;Premiere Ligue Women;Montpellier W;Le Havre W;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;France;Premiere Ligue Women;Dijon W;Nantes W;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Gambia;GFA League;Gambia Ports;Bombada;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Gambia;GFA League;Hawks;Dutch Lions;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Gambia;GFA League;Real Banjul;BST Galaxy;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Gambia;GFA League;TMT;Hart Academy;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Greece;Super League;Asteras Tripolis;Volos;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Hungary;NB I.;Ferencvaros;Ujpest;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Mali;Premiere Division;Bougouba;Real Bamako;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Mali;Premiere Division;Onze Createurs;Binga;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Mali;Premiere Division;US Bougouni;Bakaridjan;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Mauritania;Ligue 1;Police;Douane;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;South Africa;Nedbank Cup;Golden Arrows;Orbit College;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Segunda RFEF - Group 1;Dep. Fabril;Sarriana;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Segunda RFEF - Group 1;Atl. Astorga;Bergantinos;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Segunda RFEF - Group 5;Conquense;Rayo Vallecano B;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Segunda RFEF - Group 5;San Sebastian Reyes;Ilicitano;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 1;Cambados;Compostela;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 15;Aoiz;Cortes;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 18;Marchamalo;Toledo;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 18;Villarrubia;Albacete B;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 3;Laredo;UC Cartes;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 3;Bezana;Tropezon;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 4;Leioa;Zamudio;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 4;Anorga;Durango;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 5;UE Vic;Vilassar de Mar;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Spain;Tercera RFEF - Group 8;Palencia CA;Atl. Tordesillas;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Tanzania;Ligi Kuu Bara;Mtibwa Sugar;Namungo;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;Turkey;1. Lig;Pendikspor;Amedspor;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;United Arab Emirates;UAE League;Ittihad Kalba;Ajman;;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;World;Club Friendly;R. Rzeszow (Pol);Ostrowiec Swietokrzyski (Pol);;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;World;Club Friendly;Lillestrom (Nor);KFUM Oslo (Nor);;;;;upcoming
+2026-02-07T16:06:01.278007;17:00;World;Club Friendly;Lysekloster (Nor);Fana (Nor);;;;;upcoming
+2026-02-07T16:06:01.278007;17:05;Kuwait;Premier League;Al Arabi;Kazma SC;;;;;upcoming
+2026-02-07T16:06:01.278007;17:15;Croatia;HNL;Hajduk Split;Slaven Belupo;;;;;upcoming
+2026-02-07T16:06:01.278007;17:15;Italy;Serie B;Palermo;Empoli;;;;;upcoming
+2026-02-07T16:06:01.278007;17:15;Sierra Leone;Premier League;Bo Rangers;SLIFA;;;;;upcoming
+2026-02-07T16:06:01.278007;17:15;Sierra Leone;Premier League;Freetown City;Kamboi Eagles;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Iceland;League Cup;IR Reykjavik;KA Akureyri;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Israel;Ligat ha'Al;Sakhnin;Hapoel Petah Tikva;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Israel;Ligat ha'Al;Hapoel Haifa;SC Ashdod;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Italy;Serie C - Group A;Alcione Milano;Arzignano;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Italy;Serie C - Group A;Virtus Verona;Giana Erminio;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Italy;Serie C - Group A;Pergolettese;Trento;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Italy;Serie C - Group B;Ravenna;Carpi;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Italy;Serie C - Group C;Potenza;Siracusa;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Poland;Ekstraklasa;Jagiellonia;Motor Lublin;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Senegal;Ligue 1;Generation F.;Ouakam;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Senegal;Ligue 1;US Goree;Wally Daan;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Spain;Tercera RFEF - Group 12;Herbania;Arucas;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Spain;Tercera RFEF - Group 17;Utrillas;Calamocha;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Spain;Tercera RFEF - Group 18;Azuqueca;La Solana;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;Switzerland;Super League Women;St. Gallen W;Rapperswil-Jona W;;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;World;Club Friendly;Transinvest (Ltu);Banga (Ltu);;;;;upcoming
+2026-02-07T16:06:01.278007;17:30;World;Club Friendly;Transinvest (Ltu);Riteriai (Ltu);;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Czech Republic;Chance Liga;Slavia Prague;Mlada Boleslav;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group A;Avranches;Saumur Olympique;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group A;Dinan;La Roche;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group A;Bordeaux;Chateaubriant;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group A;St. Colomban Locmine;Granville;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group B;Beauvais;Epinal;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group B;Bourges 18;Wasquehal;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group B;Colmar;Blois;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group B;Dieppe;Saint-Pryve;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group B;Thionville;Haguenau;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group C;Frejus Saint Raphael;Nimes;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group C;Limonest;Rousset Ste Victoire;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group C;FC 93;Grasse;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group C;GFA74;GOAL FC;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;National 2 - Group C;Toulon;Creteil;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;France;Seconde Ligue Women;Grenoble W;Reims W;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Germany;Oberliga Niederrhein;Uerdingen;Sonsbeck;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Italy;Serie A;Genoa;Napoli;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Libya;Premier League;Al Madina;Assabah;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Libya;Premier League;Asswehly;Al Ahly Tripoli;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Mexico;Liga Premier Serie A;Leones Negros 2;Reboceros de La Piedad;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Morocco;Botola Pro;Union Touarga;Hassania Agadir;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Netherlands;Derde Divisie;HSC '21;Eemdijk;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Netherlands;Derde Divisie;Gemert;ASWH;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Netherlands;Derde Divisie;Meerssen;Noordwijk;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Slovakia;Nike liga;Dun. Streda;Slovan Bratislava;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Spain;Primera Federacion Women;Betis W;SE AEM W;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Spain;Segunda RFEF - Group 2;SD Logrones;Sestao;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Spain;Segunda RFEF - Group 3;Espanyol B;Terrassa;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Spain;Tercera RFEF - Group 12;Las Palmas C;San Fernando;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Spain;Tercera RFEF - Group 2;Gijon Industrial;Real Titanico;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Switzerland;Challenge League;Rapperswil-Jona;Yverdon;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Switzerland;Challenge League;Aarau;Wil;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Switzerland;Super League;Winterthur;Lugano;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Switzerland;Super League;Sion;Luzern;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;Turkey;Super Lig;Samsunspor;Trabzonspor;;;;;upcoming
+2026-02-07T16:06:01.278007;18:00;World;Club Friendly;Kvik Halden (Nor);Arendal (Nor);;;;;upcoming
+2026-02-07T16:06:01.278007;18:15;Belgium;Jupiler Pro League;Charleroi;Cercle Brugge KSV;;;;;upcoming
+2026-02-07T16:06:01.278007;18:15;San Marino;Campionato Sammarinese;La Fiorita;Juvenes/Dogana;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Bosnia and Herzegovina;WWIN Liga BiH;Velez Mostar;Borac Banja Luka;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;England;National League;Eastleigh;Wealdstone;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;England;Premier League;Newcastle;Brentford;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;France;National 2 - Group C;Istres;Lusitanos;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Germany;Bundesliga;B. Monchengladbach;Bayer Leverkusen;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Israel;Ligat ha'Al;Netanya;Kiryat Shmona;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Portugal;Liga 3;Os Belenenses;Trofense;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Saudi Arabia;Saudi Professional League;Al Qadsiah;Al Fateh;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Scotland;Scottish Cup;Celtic;Dundee FC;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;LaLiga;Sevilla;Girona;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;LaLiga2;Zaragoza;Eibar;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Primera RFEF - Group 1;Unionistas;Ourense CF;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Primera RFEF - Group 2;Atl. Madrid B;Alcorcon;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Segunda RFEF - Group 2;Gernika;R. Union;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Tercera RFEF - Group 16;Yague;Agoncillo;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Tercera RFEF - Group 16;Villegas;Haro Deportivo;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Tercera RFEF - Group 2;Club Siero;Gijon B;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Tercera RFEF - Group 4;Derio;Lagun Onak;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Spain;Tercera RFEF - Group 6;Hercules B;Recambios Colon;;;;;upcoming
+2026-02-07T16:06:01.278007;18:30;Wales;Cymru South;Caerau Ely;Ammanford;;;;;upcoming
+2026-02-07T16:06:01.278007;18:45;Netherlands;Eredivisie;Zwolle;FC Volendam;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Belgium;Super League Women;RSC Anderlecht W;Genk W;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Belgium;Super League Women;St. Liege W;Westerlo W;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Botswana;Premier League;Township Rollers;Orapa United;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A3;Desportivo;Portuguesa Santista;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A3;EC Sao Bernardo;Rio Preto;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A3;Rio Branco SP;Paulista;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A4;Jacarei FC;Inter de Bebedouro;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A4;Taquaritinga;ECUS SP;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A4;Nacional SP;Sao-Carlense;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Brazil;Paulista A4;Sao Caetano;Jabaquara;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;France;Ligue 1;Brest;Lorient;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;France;National 2 - Group A;Bayonne;Angouleme CFC;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;France;National 2 - Group A;Montlouis;Stade Poitevin;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Greece;Super League;Kifisia;Atromitos;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Malta;Premier League;Zabbar;Marsaxlokk;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Malta;Premier League;Hamrun;Naxxar;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Peru;Liga 1;AD Tarma;Sport Boys;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Portugal;Liga Portugal;Estoril;Tondela;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Portugal;Liga Portugal 2;Leixoes;Feirense;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Romania;Superliga;CFR Cluj;U. Cluj;;;;;upcoming
+2026-02-07T16:06:01.278007;19:00;Spain;Segunda RFEF - Group 1;Burgos CF B;Oviedo B;;;;;upcoming
+2026-02-07T16:06:01.278007;19:15;Brazil;Sergipano;America SE;Falcon;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Andorra;Primera Divisió;Penya;UE Santa Coloma;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Belgium;National Division 1 - ACFF;Royal Union SG 2;Virton;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Belgium;National Division 1 - VV;Ninove;Belisia Bilzen;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Belgium;Second Amateur Division Group VFV B;Tongeren;Hades;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Brazil;Paulista A2;Sao Bento;Gremio Prudente;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Gibraltar;National League;Lions Gibraltar;St Josephs;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Italy;Serie B;Spezia;Entella;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Poland;Division 1;Legnica;Grodzisk M.;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Poland;Division 1;Polonia Bytom;LKS Lodz;;;;;upcoming
+2026-02-07T16:06:01.278007;19:30;Poland;Division 1;Pruszkow;Wieczysta Krakow;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Africa;CAF Champions League;Kabylie (Alg);Al Ahly (Egy);;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Africa;CAF Champions League;FAR Rabat (Mar);Young Africans (Tan);;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;Challenger Pro League;Beerschot VA;Club Brugge KV U23;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;Challenger Pro League;Seraing;Anderlecht U23;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;Challenger Pro League;Sporting Lokeren;OC Charleroi;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;National Division 1 - ACFF;Tubize-Braine;Schaerbeek-Evere;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;National Division 1 - VV;Thes Sport;Hoogstraten;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;National Division 1 - VV;Houtvenne;Diegem;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;National Division 1 - VV;Lyra-Lierse;Dessel;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;National Division 1 - VV;Hasselt;Zelzate;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Belgium;Second Amateur Division Group VFV B;Wellen;Heist;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Bolivia;Torneo Amistoso de Verano;SA Bulo Bulo;Guabira;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Alagoano;CSA;Cruzeiro Arapiraca;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Alagoano;Murici;CSE;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Alagoano;ASA;SC Penedense;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Alagoano;Coruripe;CRB;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Amapaense;Trem;Macapa;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Baiano;Jequie;Vitoria;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Brasiliense;Sobradinho;Gama;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Brasiliense;Ceilandia;Capital;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Brasiliense;Samambaia;Brasilia;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Capixaba;Rio Branco ES;Forte;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Goiano;Inhumas;Goias;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Goiano;CRAC;Centro Oeste;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Goiano;Goiatuba;Atletico GO;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Goiano;Aparecidense;Ouvidorense;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Maranhense;IAPE;Moto Club;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Maranhense;Sampaio Correa;Maranhao;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Paranaense;Foz do Iguacu;Athletico-PR;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Paulista;Portuguesa;Ponte Preta;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Paulista A2;Inter de Limeira;Votuporanguense;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Paulista A2;Agua Santa;Juventus-SP;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Potiguar;Potiguar de Mossoró;Globo;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Potiguar;ABC;QFC;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Sergipano;Sergipe;Dorense;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Sergipano;Atletico Gloriense;Lagarto;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Supercopa do Brasil Women;Palmeiras W;Corinthians W;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Brazil;Tocantinense;Uniao Carmolandense;Bela Vista;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Colombia;Primera A;Aguilas;Cucuta;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;England;Premier League 2;Manchester City U21;Leeds U21;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;France;Ligue 2;St Etienne;Montpellier;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;France;National 2 - Group B;Furiani Agliani;Chantilly;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;Netherlands;Eredivisie;Twente;Heerenveen;;;;;upcoming
+2026-02-07T16:06:01.278007;20:00;USA;USL Super League Women;Carolina Ascent W;Lexington W;;;;;upcoming
+2026-02-07T16:06:01.278007;20:15;Poland;Ekstraklasa;Gornik Zabrze;Lech Poznan;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Brazil;Cearense;Ferroviario;Iguatu;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Brazil;Cearense;Horizonte;Floresta EC;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Brazil;Mineiro;Pouso Alegre;Democrata GV;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Dominican Republic;LDF;Salcedo;Delfines Del Este;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Dominican Republic;LDF;Universidad O&M;Moca;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Germany;2. Bundesliga;Darmstadt;Kaiserslautern;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Italy;Serie D - Group B;Caldiero Terme;Chievo;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Portugal;Liga 3;Santarem;Mafra;;;;;upcoming
+2026-02-07T16:06:01.278007;20:30;Switzerland;Super League;Grasshoppers;Young Boys;;;;;upcoming
+2026-02-07T16:06:01.278007;20:45;Belgium;Jupiler Pro League;Gent;Leuven;;;;;upcoming
+2026-02-07T16:06:01.278007;20:45;Italy;Serie A;Fiorentina;Torino;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Argentina;Liga Profesional;Aldosivi;Rosario Central;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Brazil;Acreano;Santa Cruz AC;Galvez;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Brazil;Paraibano;Sousa;Atl. Cajazeirense;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Brazil;Paulista A4;Lemense;Barretos EC;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Brazil;Piauiense;AE Altos;Atletico-PI;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Netherlands;Eredivisie;Sittard;Sparta Rotterdam;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Spain;LaLiga;Real Sociedad;Elche;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Spain;LaLiga2;Cadiz CF;Almeria;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Spain;Primera RFEF - Group 2;Eldense;Sabadell;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;Uruguay;Liga AUF Uruguaya;Progreso;Central Esp.;;;;;upcoming
+2026-02-07T16:06:01.278007;21:00;World;Club Friendly;San Jose Earthquakes (Usa);Charlotte (Usa);;;;;upcoming
+2026-02-07T16:06:01.278007;21:05;France;Ligue 1;Nantes;Lyon;;;;;upcoming
+2026-02-07T16:06:01.278007;21:05;France;Premiere Ligue Women;Paris FC W;PSG W;;;;;upcoming
+2026-02-07T16:06:01.278007;21:15;Peru;Liga 1;Grau;Sport Huancayo;;;;;upcoming
+2026-02-07T16:06:01.278007;21:30;Mexico;Liga Premier Serie A;Pioneros;Chiapas;;;;;upcoming
+2026-02-07T16:06:01.278007;21:30;Portugal;Liga Portugal;Arouca;Vitoria Guimaraes;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Argentina;Liga Profesional;Racing Club;Argentinos Jrs;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Mineiro;North Esporte Clube;Uberlandia;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Paulista A2;Ferroviaria;Piracicaba;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Paulista A2;Ituano;Santo Andre;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Paulista A3;Catanduva;Rio Claro;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Pernambucano;Retro;Maguary;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Brazil;Roraimense;GAS;Atl. Roraima;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Chile;Copa Chile;Deportes Temuco;D. Puerto Montt;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Chile;Liga de Primera;O'Higgins;La Serena;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Costa Rica;Liga de Ascenso;Escorpiones;Pitbulls;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Guatemala;Liga Nacional;Deportivo Achuapa;Aurora F.C.;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Nicaragua;Liga Primera;Diriangen;Matagalpa;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Panama;LPF;UMECIT;Miguelito;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;South America;South American Championship Women U20;Ecuador U20 W;Argentina U20 W;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;South America;South American Championship Women U20;Bolivia U20 W;Brazil U20 W;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;Venezuela;Liga FUTVE;Zamora;Estudiantes Merida;;;;;upcoming
+2026-02-07T16:06:01.278007;22:00;World;Club Friendly;Loudoun (Usa);Richmond Kickers (Usa);;;;;upcoming
+2026-02-07T16:06:01.278007;22:10;Colombia;Primera A;Deportes Tolima;Llaneros;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Baiano;Porto-BA;Galicia;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Gaucho;Gremio;Novo Hamburgo;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Mineiro;Atletico-MG;Athletic Club;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Paranaense;Londrina;Sao Joseense;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Paulista;Guarani;Botafogo SP;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Paulista;Novorizontino;Sao Bernardo;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Brazil;Paulista A3;Marilia;Uniao Barbarense;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Mexico;Liga Premier Serie A;Cordobes FC;Canamy;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Mexico;Liga Premier Serie A;Deportiva Venados;Celaya;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Mexico;Liga Premier Serie A;Dragones Toluca;Inter Playa Del Carmen;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;Paraguay;Copa de Primera;Rubio Nu;Sportivo Trinidense;;;;;upcoming
+2026-02-07T16:06:01.278007;22:30;World;Club Friendly;Sporting Kansas City (Usa);Minnesota United (Usa);;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Brazil;Capixaba;Vitoria ES;Rio Branco-VN;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Brazil;Catarinense;Santa Catarina;Barra FC;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Brazil;Mineiro;Tombense;URT;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Chile;Copa Chile;S. Wanderers;San Felipe;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Costa Rica;Liga de Ascenso;Carmelita;CS Uruguay;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Mexico;Liga Premier Serie A;Tritones Vallarta;Ensenada FC;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Mexico;Liga Premier Serie A;Colima FC;UA Zacatecas;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Mexico;Liga Premier Serie A;Halcones;Zacatepec;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Mexico;Liga Premier Serie B;Artesanos Metepec;Dragones de Oaxaca;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;USA;USL Super League Women;Sporting Jax W;DC Power W;;;;;upcoming
+2026-02-07T16:06:01.278007;23:00;Venezuela;Liga FUTVE;Caracas;Puerto Cabello;;;;;upcoming
+2026-02-07T16:06:01.278007;23:30;Brazil;Catarinense;Brusque;Concordia;;;;;upcoming
+2026-02-07T16:06:01.278007;23:30;Brazil;Maranhense;Imperatriz;Tuntum;;;;;upcoming
+2026-02-07T16:06:01.278007;23:30;World;Club Friendly;Portland Timbers (Usa);DC United (Usa);;;;;upcoming
